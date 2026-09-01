@@ -1,1 +1,3 @@
-Tue Sep  1 08:31:36 UTC 2026
+* [Beasts](https://github.com/nick-ng/poe-economy/wiki/Beasts) - Price of beasts and regex strings to manage the Menagerie
+* [Forbidden Jewels]() - Price of Forbidden Flesh & Flame jewel sets and links to the trade site
+* [merclab](https://github.com/nick-ng/poe-economy/wiki/merclab) - Best gem to transfigure in the Eternal Labyrinth
