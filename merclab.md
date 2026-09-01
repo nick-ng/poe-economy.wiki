@@ -1,6 +1,6 @@
 # merclab
 
-[Allflame League](https://poe.ninja/poe1/economy/allflame/skill-gems), fetched at Tue Sep 01 2026 08:31:35 GMT+0000 (Coordinated Universal Time)
+[Allflame League](https://poe.ninja/poe1/economy/allflame/skill-gems), fetched at Tue Sep 01 2026 08:39:48 GMT+0000 (Coordinated Universal Time)
 
 The following prices are for gem level < 20 and quality < 20
 
@@ -8,33 +8,33 @@ The following prices are for gem level < 20 and quality < 20
 
 Colour | Top 5 | EV
 :- | :- | -:
-🔴 red | [Summon Stone Golem of Safeguarding (160.0c)](https://poe.ninja/economy/allflame/skill-gems/summon-stone-golem-of-safeguarding-1), [Smite of Divine Judgement (106.5c)](https://poe.ninja/economy/allflame/skill-gems/smite-of-divine-judgement-1), [Volcanic Fissure of Snaking (100.0c)](https://poe.ninja/economy/allflame/skill-gems/volcanic-fissure-of-snaking-1), [Static Strike of Gathering Lightning (70.0c)](https://poe.ninja/economy/allflame/skill-gems/static-strike-of-gathering-lightning-1), [Reap of Butchery (57.0c)](https://poe.ninja/economy/allflame/skill-gems/reap-of-butchery-1) | 18.0c
 🟢 green | [Volatile Dead of Seething (216.0c)](https://poe.ninja/economy/allflame/skill-gems/volatile-dead-of-seething-1), [Cyclone of Tumult (200.0c)](https://poe.ninja/economy/allflame/skill-gems/cyclone-of-tumult-1), [Ethereal Knives of the Massacre (76.8c)](https://poe.ninja/economy/allflame/skill-gems/ethereal-knives-of-the-massacre-1), [Dual Strike of Ambidexterity (60.8c)](https://poe.ninja/economy/allflame/skill-gems/dual-strike-of-ambidexterity-1), [Elemental Hit of the Spectrum (60.0c)](https://poe.ninja/economy/allflame/skill-gems/elemental-hit-of-the-spectrum-1) | 18.0c
-🔵 blue | [Frostblink of Wintry Blast (248.0c)](https://poe.ninja/economy/allflame/skill-gems/frostblink-of-wintry-blast-1), [Righteous Fire of Arcane Devotion (149.0c)](https://poe.ninja/economy/allflame/skill-gems/righteous-fire-of-arcane-devotion-1), [Arc of Oscillating (139.6c)](https://poe.ninja/economy/allflame/skill-gems/arc-of-oscillating-1), [Lightning Tendrils of Escalation (100.0c)](https://poe.ninja/economy/allflame/skill-gems/lightning-tendrils-of-escalation-1), [Lightning Tendrils of Eccentricity (55.4c)](https://poe.ninja/economy/allflame/skill-gems/lightning-tendrils-of-eccentricity-1) | 14.3c
+🔴 red | [Summon Stone Golem of Safeguarding (160.0c)](https://poe.ninja/economy/allflame/skill-gems/summon-stone-golem-of-safeguarding-1), [Smite of Divine Judgement (106.5c)](https://poe.ninja/economy/allflame/skill-gems/smite-of-divine-judgement-1), [Volcanic Fissure of Snaking (100.0c)](https://poe.ninja/economy/allflame/skill-gems/volcanic-fissure-of-snaking-1), [Static Strike of Gathering Lightning (70.0c)](https://poe.ninja/economy/allflame/skill-gems/static-strike-of-gathering-lightning-1), [Reap of Butchery (57.0c)](https://poe.ninja/economy/allflame/skill-gems/reap-of-butchery-1) | 18.0c
+🔵 blue | [Frostblink of Wintry Blast (250.0c)](https://poe.ninja/economy/allflame/skill-gems/frostblink-of-wintry-blast-1), [Righteous Fire of Arcane Devotion (145.4c)](https://poe.ninja/economy/allflame/skill-gems/righteous-fire-of-arcane-devotion-1), [Arc of Oscillating (139.7c)](https://poe.ninja/economy/allflame/skill-gems/arc-of-oscillating-1), [Lightning Tendrils of Escalation (100.0c)](https://poe.ninja/economy/allflame/skill-gems/lightning-tendrils-of-escalation-1), [Lightning Tendrils of Eccentricity (55.0c)](https://poe.ninja/economy/allflame/skill-gems/lightning-tendrils-of-eccentricity-1) | 14.3c
 
-## Transform a non-Transfigured Skill Gem to a Transfigured version - 248.0c
+## Transform a non-Transfigured Skill Gem to a Transfigured version - 250.0c
 Normal Gem | # | Transfigured Gems | EV
  :- | -: | :- | -: 
-[Frostblink](https://www.poewiki.net/wiki/Frostblink) | 1 | [Frostblink of Wintry Blast (248.0c)](https://poe.ninja/economy/allflame/skill-gems/frostblink-of-wintry-blast-1) | 248.0c
+[Frostblink](https://www.poewiki.net/wiki/Frostblink) | 1 | [Frostblink of Wintry Blast (250.0c)](https://poe.ninja/economy/allflame/skill-gems/frostblink-of-wintry-blast-1) | 250.0c
 [Volatile Dead](https://www.poewiki.net/wiki/Volatile_Dead) | 2 | [Volatile Dead of Seething (216.0c)](https://poe.ninja/economy/allflame/skill-gems/volatile-dead-of-seething-1), [Volatile Dead of Confinement (3.0c)](https://poe.ninja/economy/allflame/skill-gems/volatile-dead-of-confinement-1) | 216.0c
 [Cyclone](https://www.poewiki.net/wiki/Cyclone) | 1 | [Cyclone of Tumult (200.0c)](https://poe.ninja/economy/allflame/skill-gems/cyclone-of-tumult-1) | 200.0c
 [Summon Stone Golem](https://www.poewiki.net/wiki/Summon_Stone_Golem) | 2 | [Summon Stone Golem of Safeguarding (160.0c)](https://poe.ninja/economy/allflame/skill-gems/summon-stone-golem-of-safeguarding-1), [Summon Stone Golem of Hordes (10.0c)](https://poe.ninja/economy/allflame/skill-gems/summon-stone-golem-of-hordes-1) | 160.0c
-[Righteous Fire](https://www.poewiki.net/wiki/Righteous_Fire) | 1 | [Righteous Fire of Arcane Devotion (149.0c)](https://poe.ninja/economy/allflame/skill-gems/righteous-fire-of-arcane-devotion-1) | 149.0c
-[Arc](https://www.poewiki.net/wiki/Arc) | 5 | [Arc of Oscillating (139.6c)](https://poe.ninja/economy/allflame/skill-gems/arc-of-oscillating-1), [Arc of Surging (3.0c)](https://poe.ninja/economy/allflame/skill-gems/arc-of-surging-1), [Arcanist Brand (1.0c)](https://poe.ninja/economy/allflame/skill-gems/arcanist-brand-1), [Arctic Armour (1.0c)](https://poe.ninja/economy/allflame/skill-gems/arctic-armour-1), [Arcane Cloak (0.9c)](https://poe.ninja/economy/allflame/skill-gems/arcane-cloak-1) | 139.6c
+[Righteous Fire](https://www.poewiki.net/wiki/Righteous_Fire) | 1 | [Righteous Fire of Arcane Devotion (145.4c)](https://poe.ninja/economy/allflame/skill-gems/righteous-fire-of-arcane-devotion-1) | 145.4c
+[Arc](https://www.poewiki.net/wiki/Arc) | 5 | [Arc of Oscillating (139.7c)](https://poe.ninja/economy/allflame/skill-gems/arc-of-oscillating-1), [Arc of Surging (3.0c)](https://poe.ninja/economy/allflame/skill-gems/arc-of-surging-1), [Arcanist Brand (1.0c)](https://poe.ninja/economy/allflame/skill-gems/arcanist-brand-1), [Arctic Armour (1.0c)](https://poe.ninja/economy/allflame/skill-gems/arctic-armour-1), [Arcane Cloak (0.9c)](https://poe.ninja/economy/allflame/skill-gems/arcane-cloak-1) | 139.7c
 [Smite](https://www.poewiki.net/wiki/Smite) | 1 | [Smite of Divine Judgement (106.5c)](https://poe.ninja/economy/allflame/skill-gems/smite-of-divine-judgement-1) | 106.5c
 [Volcanic Fissure](https://www.poewiki.net/wiki/Volcanic_Fissure) | 1 | [Volcanic Fissure of Snaking (100.0c)](https://poe.ninja/economy/allflame/skill-gems/volcanic-fissure-of-snaking-1) | 100.0c
-[Lightning Tendrils](https://www.poewiki.net/wiki/Lightning_Tendrils) | 2 | [Lightning Tendrils of Escalation (100.0c)](https://poe.ninja/economy/allflame/skill-gems/lightning-tendrils-of-escalation-1), [Lightning Tendrils of Eccentricity (55.4c)](https://poe.ninja/economy/allflame/skill-gems/lightning-tendrils-of-eccentricity-1) | 100.0c
+[Lightning Tendrils](https://www.poewiki.net/wiki/Lightning_Tendrils) | 2 | [Lightning Tendrils of Escalation (100.0c)](https://poe.ninja/economy/allflame/skill-gems/lightning-tendrils-of-escalation-1), [Lightning Tendrils of Eccentricity (55.0c)](https://poe.ninja/economy/allflame/skill-gems/lightning-tendrils-of-eccentricity-1) | 100.0c
 [Ethereal Knives](https://www.poewiki.net/wiki/Ethereal_Knives) | 2 | [Ethereal Knives of the Massacre (76.8c)](https://poe.ninja/economy/allflame/skill-gems/ethereal-knives-of-the-massacre-1), [Ethereal Knives of Lingering Blades (33.8c)](https://poe.ninja/economy/allflame/skill-gems/ethereal-knives-of-lingering-blades-1) | 76.8c
 
 <details><summary> All Gems </summary>
 
 ```
-- 248.0 Frostblink (1, Frostblink of Wintry Blast)
+- 250.0 Frostblink (1, Frostblink of Wintry Blast)
 - 216.0 Volatile Dead (2, Volatile Dead of Seething, Volatile Dead of Confinement)
 - 200.0 Cyclone (1, Cyclone of Tumult)
 - 160.0 Summon Stone Golem (2, Summon Stone Golem of Safeguarding, Summon Stone Golem of Hordes)
-- 149.0 Righteous Fire (1, Righteous Fire of Arcane Devotion)
-- 139.6 Arc (5, Arc of Oscillating, Arc of Surging, Arcanist Brand, Arctic Armour, Arcane Cloak)
+- 145.4 Righteous Fire (1, Righteous Fire of Arcane Devotion)
+- 139.7 Arc (5, Arc of Oscillating, Arc of Surging, Arcanist Brand, Arctic Armour, Arcane Cloak)
 - 106.5 Smite (1, Smite of Divine Judgement)
 - 100.0 Volcanic Fissure (1, Volcanic Fissure of Snaking)
 - 100.0 Lightning Tendrils (2, Lightning Tendrils of Escalation, Lightning Tendrils of Eccentricity)
@@ -43,7 +43,7 @@ Normal Gem | # | Transfigured Gems | EV
 - 60.8 Dual Strike (1, Dual Strike of Ambidexterity)
 - 60.0 Elemental Hit (1, Elemental Hit of the Spectrum)
 - 60.0 Lancing Steel (1, Lancing Steel of Spraying)
-- 59.8 Lightning Strike (1, Lightning Strike of Arcing)
+- 59.7 Lightning Strike (1, Lightning Strike of Arcing)
 - 57.8 Animate Weapon (2, Animate Weapon of Ranged Arms, Animate Weapon of Self Reflection)
 - 57.0 Reap (1, Reap of Butchery)
 - 50.0 Detonate Dead (2, Detonate Dead of Scavenging, Detonate Dead of Chain Reaction)
@@ -51,9 +51,9 @@ Normal Gem | # | Transfigured Gems | EV
 - 48.0 Firestorm (2, Firestorm of Pelting, Firestorm of Meteors)
 - 39.0 Kinetic Blast (1, Kinetic Blast of Clustering)
 - 35.0 Ground Slam (1, Ground Slam of Earthshaking)
+- 30.0 Viper Strike (1, Viper Strike of the Mamba)
 - 30.0 Blade Blast (2, Blade Blast of Unloading, Blade Blast of Dagger Detonation)
 - 29.3 Lacerate (2, Lacerate of Haemorrhage, Lacerate of Butchering)
-- 29.2 Viper Strike (1, Viper Strike of the Mamba)
 - 28.4 Forbidden Rite (1, Forbidden Rite of Soul Sacrifice)
 - 25.0 Toxic Rain (2, Toxic Rain of Withering, Toxic Rain of Sporeburst)
 - 25.0 Ball Lightning (2, Ball Lightning of Static, Ball Lightning of Orbiting)
@@ -66,22 +66,21 @@ Normal Gem | # | Transfigured Gems | EV
 - 20.0 Storm Burst (1, Storm Burst of Repulsion)
 - 19.9 Tornado (3, Tornado of Elemental Turbulence, Tornado Shot of Cloudburst, Tornado Shot)
 - 19.6 Blade Vortex (1, Blade Vortex of the Scythe)
-- 19.0 Raise Zombie (2, Raise Zombie of Falling, Raise Zombie of Slamming)
-- 18.9 Flame Surge (1, Flame Surge of Combusting)
+- 19.1 Raise Zombie (2, Raise Zombie of Falling, Raise Zombie of Slamming)
+- 19.0 Flame Surge (1, Flame Surge of Combusting)
 - 17.4 Leap Slam (1, Leap Slam of Groundbreaking)
 - 17.0 Crackling Lance (2, Crackling Lance of Branching, Crackling Lance of Disintegration)
 - 15.8 Chain Hook (1, Chain Hook of Angling)
 - 15.0 Cremation (2, Cremation of the Volcano, Cremation of Exhuming)
 - 15.0 Summon Carrion Golem (2, Summon Carrion Golem of Hordes, Summon Carrion Golem of Scavenging)
 - 15.0 Summon Raging Spirit (1, Summon Raging Spirit of Enormity)
-- 14.0 Dominating Blow (1, Dominating Blow of Inspiring)
 - 14.0 Hexblast (2, Hexblast of Contradiction, Hexblast of Havoc)
+- 13.9 Dominating Blow (1, Dominating Blow of Inspiring)
 - 12.0 Summon Flame Golem (2, Summon Flame Golem of Hordes, Summon Flame Golem of the Meteor)
 - 11.0 Burning Arrow (1, Burning Arrow of Vigour)
 - 11.0 Rain of Arrows (2, Rain of Arrows of Saturation, Rain of Arrows of Artillery)
 - 11.0 Flame Dash (1, Flame Dash of Return)
 - 10.0 Animate Guardian (1, Animate Guardian of Smiting)
-- 10.0 Boneshatter (2, Boneshatter of Complex Trauma, Boneshatter of Carnage)
 - 10.0 Consecrated Path (1, Consecrated Path of Endurance)
 - 10.0 Rage Vortex (1, Rage Vortex of Berserking)
 - 10.0 Barrage (1, Barrage of Volley Fire)
@@ -94,9 +93,10 @@ Normal Gem | # | Transfigured Gems | EV
 - 10.0 Shock Nova (1, Shock Nova of Procession)
 - 10.0 Soulrend (2, Soulrend of Reaping, Soulrend of the Spiral)
 - 9.8 Incinerate (2, Incinerate of Venting, Incinerate of Expanse)
+- 9.3 Boneshatter (2, Boneshatter of Complex Trauma, Boneshatter of Carnage)
 - 9.0 Summon Holy Relic (1, Summon Holy Relic of Conviction)
+- 9.0 Summon Skeletons (2, Summon Skeletons of Mages, Summon Skeletons of Archers)
 - 8.5 Void Sphere (1, Void Sphere of Rending)
-- 8.4 Summon Skeletons (2, Summon Skeletons of Mages, Summon Skeletons of Archers)
 - 8.0 Ice Shot (1, Ice Shot of Penetration)
 - 8.0 Essence Drain (2, Essence Drain of Wickedness, Essence Drain of Desperation)
 - 7.0 Flicker Strike (1, Flicker Strike of Power)
@@ -105,6 +105,7 @@ Normal Gem | # | Transfigured Gems | EV
 - 6.0 Molten Strike (1, Molten Strike of the Zenith)
 - 6.0 Blade Trap (2, Blade Trap of Greatswords, Blade Trap of Laceration)
 - 6.0 Pyroclast Mine (1, Pyroclast Mine of Sabotage)
+- 5.4 Bane (1, Bane of Condemnation)
 - 5.0 Exsanguinate (1, Exsanguinate of Transmission)
 - 5.0 Shield Crush (1, Shield Crush of the Chieftain)
 - 5.0 Sunder (1, Sunder of Earthbreaking)
@@ -112,14 +113,13 @@ Normal Gem | # | Transfigured Gems | EV
 - 5.0 Bladefall (2, Bladefall of Volleys, Bladefall of Impaling)
 - 5.0 Scourge Arrow (1, Scourge Arrow of Menace)
 - 5.0 Spectral Shield Throw (1, Spectral Shield Throw of Shattering)
-- 5.0 Bane (1, Bane of Condemnation)
 - 5.0 Bodyswap (1, Bodyswap of Sacrifice)
 - 5.0 Ice Spear (1, Ice Spear of Splitting)
 - 5.0 Kinetic Rain (1, Kinetic Rain of Impact)
 - 5.0 Kinetic Rain (1, Kinetic Rain of Impact)
 - 5.0 Lightning Conduit (1, Lightning Conduit of the Heavens)
 - 5.0 Summon Reaper (2, Summon Reaper of Revenants, Summon Reaper of Eviscerating)
-- 4.7 Kinetic Bolt (1, Kinetic Bolt of Fragmentation)
+- 4.8 Kinetic Bolt (1, Kinetic Bolt of Fragmentation)
 - 4.5 Vortex (1, Vortex of Projection)
 - 4.2 Lightning Trap (1, Lightning Trap of Sparking)
 - 4.0 Holy Sweep (1, Holy Sweep of Hammerfalls)
@@ -196,11 +196,11 @@ Exceptional Gem | Price
 [Enhance Support](https://poe.ninja/economy/allflame/skill-gems/enhance-support-1) | 5.0c
 Average | 201.7c
 
-## Expected Value per Lab: 36.4c
+## Expected Value per Lab: 36.5c
 
 Divine Font | EV | Appearance Rate
  :- | -: | -: 
 Transform a Skill Gem to be a random Transfigured Gem of the same colour | 18.0c | 100.0%
-Transform a non-Transfigured Skill Gem to be a random Transfigured version | 248.0c | 6.0%
+Transform a non-Transfigured Skill Gem to be a random Transfigured version | 250.0c | 6.0%
 Exchange a Support Gem for a random Exceptional Gem | 201.7c | 2.5%
-Average | 36.4c | -
+Average | 36.5c | -
