@@ -1,31 +1,31 @@
 # Beasts
 
-[Allflame League](https://poe.ninja/poe1/economy/allflame/beasts), fetched at Sat Sep 05 2026 04:50:28 GMT+0000 (Coordinated Universal Time)
+[Allflame League](https://poe.ninja/poe1/economy/allflame/beasts), fetched at Sat Sep 05 2026 11:56:49 GMT+0000 (Coordinated Universal Time)
 
 Yellow Beasts: 3c
 
 
-## Keep (6c - 898.4c)
+## Keep (6c - 850.4c)
 
 ```
-l pl|ck m|cic c|bris|numu|ld h|arru|bleb|id v|qawa|aice|l cy|c ti|l cr|id w
+l pl|ck m|cic c|bris|numu|ld h|arru|bleb|id v|qawa|aice|c ti|l cy|l cr|id w
 ```
 
 <details><summary> Beast Prices </summary><ul>
-<li>Fenumal Plagued Arachnid: 898.4c</li>
-<li>Black Mórrigan: 700c</li>
-<li>Craicic Croaker: 470c</li>
-<li>Wild Bristle Matron: 271.4c</li>
-<li>Fenumus, First of the Night: 75c</li>
-<li>Wild Hellion Alpha: 56c</li>
+<li>Fenumal Plagued Arachnid: 850.4c</li>
+<li>Black Mórrigan: 775c</li>
+<li>Craicic Croaker: 534c</li>
+<li>Wild Bristle Matron: 332c</li>
+<li>Fenumus, First of the Night: 74c</li>
+<li>Wild Hellion Alpha: 68c</li>
 <li>Farrul, First of the Plains: 50c</li>
-<li>Wild Brambleback: 49c</li>
+<li>Wild Brambleback: 50c</li>
 <li>Vivid Vulture: 45c</li>
-<li>Saqawal, First of the Sky: 34c</li>
-<li>Craiceann, First of the Deep: 24.9c</li>
-<li>Primal Cystcaller: 24c</li>
-<li>Farric Tiger Alpha: 20c</li>
-<li>Primal Crushclaw: 10c</li>
+<li>Saqawal, First of the Sky: 37.7c</li>
+<li>Craiceann, First of the Deep: 35c</li>
+<li>Farric Tiger Alpha: 27.8c</li>
+<li>Primal Cystcaller: 20c</li>
+<li>Primal Crushclaw: 13c</li>
 <li>Vivid Watcher: 6c</li>
 </ul></details>
 
@@ -39,14 +39,14 @@ lf a
 <li>Farric Wolf Alpha: 3c</li>
 </ul></details>
 
-## Trash (1c - 2c)
+## Trash (0.66c - 2c)
 
 ```
-ic v|ic l|al h|cic m|c sq|ic u|c sav|e vu|c fr|al q|c gol|c ga|mal d|c wa|ne ch|magm|c ta|e rhe|c sh
+ic v|ic l|al h|cic m|c sq|ic u|c sav|e vu|c fr|al q|c gol|mal d|c wa|ne ch|magm|c ta|e rhe|c sh
 ```
 
 ```
-c san|al w|ine rho|ne co|l sco|c pi|c fl|c ch|ne re|ic a|c sp|c goa|ne b|l scr|d ab|ex m
+c san|al w|ine rho|ne co|l sco|c pi|c fl|c ch|ne re|ic a|c sp|c goa|ne b|l scr|d ab|ex m|c ga
 ```
 
 <details><summary> Beast Prices </summary><ul>
@@ -61,7 +61,6 @@ c san|al w|ine rho|ne co|l sco|c pi|c fl|c ch|ne re|ic a|c sp|c goa|ne b|l scr|d
 <li>Farric Frost Hellion Alpha: 1c</li>
 <li>Fenumal Queen: 1c</li>
 <li>Farric Goliath: 1c</li>
-<li>Farric Gargantuan: 1c</li>
 <li>Fenumal Devourer: 1c</li>
 <li>Craicic Watcher: 1c</li>
 <li>Saqawine Chimeral: 1c</li>
@@ -85,4 +84,5 @@ c san|al w|ine rho|ne co|l sco|c pi|c fl|c ch|ne re|ic a|c sp|c goa|ne b|l scr|d
 <li>Fenumal Scrabbler: 1c</li>
 <li>Vivid Abberarach: 1c</li>
 <li>Primal Rhex Matriarch: 1c</li>
+<li>Farric Gargantuan: 0.66c</li>
 </ul></details>
