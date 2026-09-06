@@ -1,6 +1,6 @@
 # Beasts
 
-[Allflame League](https://poe.ninja/poe1/economy/allflame/beasts), fetched at Sun Sep 06 2026 21:34:13 GMT+0000 (Coordinated Universal Time)
+[Allflame League](https://poe.ninja/poe1/economy/allflame/beasts), fetched at Sun Sep 06 2026 22:13:52 GMT+0000 (Coordinated Universal Time)
 
 Yellow Beasts: 3c
 
@@ -16,27 +16,27 @@ ck m|l pl|cic c|bris|bleb|numu|ld h|arru|aice|id v|qawa|l cy|c ti|l cr|id w
 <li>Fenumal Plagued Arachnid: 796.4c</li>
 <li>Craicic Croaker: 796.4c</li>
 <li>Wild Bristle Matron: 398.2c</li>
-<li>Wild Brambleback: 100c</li>
+<li>Wild Brambleback: 118.9c</li>
 <li>Fenumus, First of the Night: 70c</li>
 <li>Wild Hellion Alpha: 60c</li>
 <li>Farrul, First of the Plains: 50c</li>
 <li>Craiceann, First of the Deep: 50c</li>
-<li>Vivid Vulture: 40c</li>
+<li>Vivid Vulture: 39.6c</li>
 <li>Saqawal, First of the Sky: 38.8c</li>
-<li>Primal Cystcaller: 25.1c</li>
-<li>Farric Tiger Alpha: 15.7c</li>
-<li>Primal Crushclaw: 14.7c</li>
+<li>Primal Cystcaller: 23c</li>
+<li>Farric Tiger Alpha: 15.8c</li>
+<li>Primal Crushclaw: 13c</li>
 <li>Vivid Watcher: 6c</li>
 </ul></details>
 
-## Borderline (3.5c)
+## Borderline (3c)
 
 ```
 c sq
 ```
 
 <details><summary> Beast Prices </summary><ul>
-<li>Craicic Squid: 3.5c</li>
+<li>Craicic Squid: 3c</li>
 </ul></details>
 
 ## Trash (0.6c - 2c)
