@@ -1,42 +1,43 @@
 # Beasts
 
-[Allflame League](https://poe.ninja/poe1/economy/allflame/beasts), fetched at Sat Sep 05 2026 22:09:51 GMT+0000 (Coordinated Universal Time)
+[Allflame League](https://poe.ninja/poe1/economy/allflame/beasts), fetched at Sun Sep 06 2026 04:58:02 GMT+0000 (Coordinated Universal Time)
 
 Yellow Beasts: 3c
 
 
-## Keep (7c - 836.8c)
+## Keep (7c - 806.7c)
 
 ```
-ck m|cic c|l pl|bris|numu|ld h|bleb|arru|id v|qawa|l cy|l cr|c ti|id w
+cic c|ck m|l pl|bris|bleb|numu|ld h|arru|aice|id v|qawa|l cy|c ti|l cr|id w
 ```
 
 <details><summary> Beast Prices </summary><ul>
-<li>Black Mórrigan: 836.8c</li>
-<li>Craicic Croaker: 836.8c</li>
-<li>Fenumal Plagued Arachnid: 787.4c</li>
-<li>Wild Bristle Matron: 342c</li>
-<li>Fenumus, First of the Night: 75c</li>
-<li>Wild Hellion Alpha: 66.6c</li>
-<li>Wild Brambleback: 55c</li>
+<li>Craicic Croaker: 806.7c</li>
+<li>Black Mórrigan: 796c</li>
+<li>Fenumal Plagued Arachnid: 689.3c</li>
+<li>Wild Bristle Matron: 424.8c</li>
+<li>Wild Brambleback: 163c</li>
+<li>Fenumus, First of the Night: 74.3c</li>
+<li>Wild Hellion Alpha: 65.1c</li>
 <li>Farrul, First of the Plains: 50c</li>
-<li>Vivid Vulture: 44.8c</li>
-<li>Saqawal, First of the Sky: 35c</li>
-<li>Primal Cystcaller: 20c</li>
-<li>Primal Crushclaw: 20c</li>
-<li>Farric Tiger Alpha: 18.5c</li>
+<li>Craiceann, First of the Deep: 44.1c</li>
+<li>Vivid Vulture: 39.8c</li>
+<li>Saqawal, First of the Sky: 37c</li>
+<li>Primal Cystcaller: 22c</li>
+<li>Farric Tiger Alpha: 20c</li>
+<li>Primal Crushclaw: 10c</li>
 <li>Vivid Watcher: 7c</li>
 </ul></details>
 
-## Borderline (3c)
+## Borderline (3c - 5c)
 
 ```
-lf a|c sq
+c sq|lf a
 ```
 
 <details><summary> Beast Prices </summary><ul>
+<li>Craicic Squid: 5c</li>
 <li>Farric Wolf Alpha: 3c</li>
-<li>Craicic Squid: 3c</li>
 </ul></details>
 
 ## Trash (1c - 2c)
