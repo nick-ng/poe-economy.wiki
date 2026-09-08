@@ -1,32 +1,32 @@
 # Beasts
 
-[Allflame League](https://poe.ninja/poe1/economy/allflame/beasts), fetched at Tue Sep 08 2026 13:00:11 GMT+0000 (Coordinated Universal Time)
+[Allflame League](https://poe.ninja/poe1/economy/allflame/beasts), fetched at Tue Sep 08 2026 19:31:17 GMT+0000 (Coordinated Universal Time)
 
 Yellow Beasts: 3c
 
 
-## Keep (8c - 1078c)
+## Keep (9c - 1068c)
 
 ```
-ck m|l pl|cic c|bris|bleb|id v|ld h|arru|numu|qawa|aice|l cy|l cr|c ti|id w
+ck m|l pl|cic c|bris|bleb|ld h|numu|id v|arru|aice|l cy|qawa|l cr|c ti|id w
 ```
 
 <details><summary> Beast Prices </summary><ul>
-<li>Black Mórrigan: 1078c</li>
-<li>Fenumal Plagued Arachnid: 700.1c</li>
-<li>Craicic Croaker: 685.6c</li>
-<li>Wild Bristle Matron: 322.8c</li>
-<li>Wild Brambleback: 100c</li>
-<li>Vivid Vulture: 74.6c</li>
-<li>Wild Hellion Alpha: 67.1c</li>
-<li>Farrul, First of the Plains: 49c</li>
-<li>Fenumus, First of the Night: 30c</li>
-<li>Saqawal, First of the Sky: 29.6c</li>
-<li>Craiceann, First of the Deep: 28.8c</li>
-<li>Primal Cystcaller: 24c</li>
-<li>Primal Crushclaw: 20c</li>
-<li>Farric Tiger Alpha: 9.1c</li>
-<li>Vivid Watcher: 8c</li>
+<li>Black Mórrigan: 1068c</li>
+<li>Fenumal Plagued Arachnid: 711.6c</li>
+<li>Craicic Croaker: 650c</li>
+<li>Wild Bristle Matron: 355.7c</li>
+<li>Wild Brambleback: 114.2c</li>
+<li>Wild Hellion Alpha: 80.5c</li>
+<li>Fenumus, First of the Night: 59.8c</li>
+<li>Vivid Vulture: 50c</li>
+<li>Farrul, First of the Plains: 40c</li>
+<li>Craiceann, First of the Deep: 30c</li>
+<li>Primal Cystcaller: 28.8c</li>
+<li>Saqawal, First of the Sky: 26.8c</li>
+<li>Primal Crushclaw: 15c</li>
+<li>Farric Tiger Alpha: 9c</li>
+<li>Vivid Watcher: 9c</li>
 </ul></details>
 
 ## Borderline (3c)
