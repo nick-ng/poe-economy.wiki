@@ -1,24 +1,24 @@
 # Beasts
 
-[Allflame League](https://poe.ninja/poe1/economy/allflame/beasts), fetched at Fri Sep 11 2026 08:51:56 GMT+0000 (Coordinated Universal Time)
+[Allflame League](https://poe.ninja/poe1/economy/allflame/beasts), fetched at Fri Sep 11 2026 08:56:42 GMT+0000 (Coordinated Universal Time)
 
 Yellow Beasts: 3c
 
 
-## Keep (6c - 876.3c)
+## Keep (6c - 896c)
 
 ```
-ck m|l pl|bris|cic c|id v|numu|ld h|bleb|arru|l cy|aice|qawa|l cr|c ti|id w
+ck m|bris|l pl|cic c|id v|numu|ld h|bleb|arru|l cy|aice|qawa|l cr|c ti|id w
 ```
 
 <details><summary> Beast Prices </summary><ul>
-<li>Black Mórrigan: 876.3c</li>
+<li>Black Mórrigan: 896c</li>
+<li>Wild Bristle Matron: 700.4c</li>
 <li>Fenumal Plagued Arachnid: 600c</li>
-<li>Wild Bristle Matron: 600c</li>
-<li>Craicic Croaker: 459c</li>
-<li>Vivid Vulture: 70c</li>
+<li>Craicic Croaker: 499.8c</li>
+<li>Vivid Vulture: 74c</li>
 <li>Fenumus, First of the Night: 67.6c</li>
-<li>Wild Hellion Alpha: 65c</li>
+<li>Wild Hellion Alpha: 64.4c</li>
 <li>Wild Brambleback: 60c</li>
 <li>Farrul, First of the Plains: 40c</li>
 <li>Primal Cystcaller: 39c</li>
