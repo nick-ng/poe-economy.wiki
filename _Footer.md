@@ -1,1 +1,1 @@
-Priced from [poe.ninja](https://poe.ninja)
+Prices from [poe.ninja](https://poe.ninja)
