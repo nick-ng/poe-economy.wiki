@@ -1,6 +1,6 @@
 # Forbidden Jewels
 
-[Allflame League](https://poe.ninja/poe1/economy/allflame/forbidden-jewels), fetched at Sat Sep 12 2026 05:35:27 GMT+0000 (Coordinated Universal Time)
+[Allflame League](https://poe.ninja/poe1/economy/allflame/forbidden-jewels), fetched at Sat Sep 12 2026 05:42:11 GMT+0000 (Coordinated Universal Time)
 
 For builds that want Forbidden jewels of their own ascendancy, this can help you find the cheapest set to buy
 

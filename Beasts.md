@@ -1,6 +1,6 @@
 # Beasts
 
-[Allflame League](https://poe.ninja/poe1/economy/allflame/beasts), fetched at Sat Sep 12 2026 05:35:27 GMT+0000 (Coordinated Universal Time)
+[Allflame League](https://poe.ninja/poe1/economy/allflame/beasts), fetched at Sat Sep 12 2026 05:42:11 GMT+0000 (Coordinated Universal Time)
 
 Yellow Beasts: 3c
 
