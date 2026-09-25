@@ -1,33 +1,33 @@
 # Beasts
 
-[Allflame League](https://poe.ninja/poe1/economy/allflame/beasts), fetched at Thu Sep 24 2026 23:18:44 GMT+0000 (Coordinated Universal Time)
+[Allflame League](https://poe.ninja/poe1/economy/allflame/beasts), fetched at Fri Sep 25 2026 05:14:12 GMT+0000 (Coordinated Universal Time)
 
-Yellow Beasts: 2.8c
+Yellow Beasts: 3c
 
 
-## Keep (7.6c - 548.4c)
+## Keep (6.7c - 636.8c)
 
 ```
-ck m|l pl|cic c|bris|ld h|numu|bleb|arru|l cy|id v|aice|l cr|c ti|qawa|cic m|id w
+l pl|ck m|cic c|bris|ld h|numu|bleb|arru|l cy|aice|id v|c ti|l cr|qawa|cic m|id w
 ```
 
 <details><summary> Beast Prices </summary><ul>
-<li>Black Mórrigan: 548.4c</li>
-<li>Fenumal Plagued Arachnid: 430c</li>
-<li>Craicic Croaker: 362.2c</li>
-<li>Wild Bristle Matron: 99.6c</li>
-<li>Wild Hellion Alpha: 80c</li>
+<li>Fenumal Plagued Arachnid: 636.8c</li>
+<li>Black Mórrigan: 519c</li>
+<li>Craicic Croaker: 329c</li>
+<li>Wild Bristle Matron: 97c</li>
+<li>Wild Hellion Alpha: 74.8c</li>
 <li>Fenumus, First of the Night: 60c</li>
 <li>Wild Brambleback: 50c</li>
 <li>Farrul, First of the Plains: 49c</li>
-<li>Primal Cystcaller: 45c</li>
-<li>Vivid Vulture: 35c</li>
-<li>Craiceann, First of the Deep: 34.3c</li>
-<li>Primal Crushclaw: 18c</li>
+<li>Primal Cystcaller: 44c</li>
+<li>Craiceann, First of the Deep: 35c</li>
+<li>Vivid Vulture: 34c</li>
 <li>Farric Tiger Alpha: 15c</li>
-<li>Saqawal, First of the Sky: 13.8c</li>
+<li>Primal Crushclaw: 15c</li>
+<li>Saqawal, First of the Sky: 13.2c</li>
 <li>Craicic Maw: 8c</li>
-<li>Vivid Watcher: 7.6c</li>
+<li>Vivid Watcher: 6.7c</li>
 </ul></details>
 
 ## Borderline
@@ -35,7 +35,7 @@ ck m|l pl|cic c|bris|ld h|numu|bleb|arru|l cy|id v|aice|l cr|c ti|qawa|cic m|id 
 There are no worthy beasts
 
 
-## Trash (0.66c - 2c)
+## Trash (0.91c - 2c)
 
 ```
 ic v|al h|c wo|c sq|ic l|e vu|c fr|al q|c ga|mal d|c wa|ne ch|magm|e rhe|c sh|c san|al w|ne co|l sco
@@ -76,9 +76,9 @@ c pi|c fl|c ch|ne re|ic a|c sp|c goa|ne b|l scr|d ab|ex m|ic u|c ta|c sav|c gol|
 <li>Fenumal Scrabbler: 1c</li>
 <li>Vivid Abberarach: 1c</li>
 <li>Primal Rhex Matriarch: 1c</li>
-<li>Farric Ursa: 0.83c</li>
-<li>Farric Taurus: 0.79c</li>
-<li>Craicic Savage Crab: 0.69c</li>
-<li>Farric Goliath: 0.66c</li>
-<li>Saqawine Rhoa: 0.66c</li>
+<li>Farric Ursa: 0.94c</li>
+<li>Farric Taurus: 0.93c</li>
+<li>Craicic Savage Crab: 0.92c</li>
+<li>Farric Goliath: 0.91c</li>
+<li>Saqawine Rhoa: 0.91c</li>
 </ul></details>
