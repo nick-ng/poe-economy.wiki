@@ -1,6 +1,6 @@
 # Delve
 
-[Allflame League](https://poe.ninja/poe1/economy/allflame/fossils), fetched at Fri Oct 02 2026 20:52:48 GMT+0000 (Coordinated Universal Time)
+[Allflame League](https://poe.ninja/poe1/economy/allflame/fossils), fetched at Sat Oct 03 2026 05:36:33 GMT+0000 (Coordinated Universal Time)
 
 [poewiki](https://www.poewiki.net/wiki/Delve)
 
@@ -8,22 +8,22 @@
 
 Resonator | Chaos | Azurite / Chaos
 :- | -: | -:
-4 socket resonator | 192.9c | -
-1 socket resonator | 0.7c | 405.6
-2 socket resonator | 0.6c | 1226.5
-3 socket resonator | 0.6c | 6323.8
+4 socket resonator | 210.1c | -
+1 socket resonator | 0.6c | 478.1
+2 socket resonator | 0.5c | 1476.4
+3 socket resonator | 0.6c | 6237.5
 
 ## Biomes
 
 Biome | Average Fossil | Exclusive Node | Exclusive Fossil | Exclusive Price
 :- | -: | :- | :- | -:
-![Mines](https://raw.githubusercontent.com/nick-ng/poe-economy/refs/heads/main/images/60px-Delve_Biome_Mines.png "Mines") | 11.2c | - | - | -
-![Fungal Caverns](https://raw.githubusercontent.com/nick-ng/poe-economy/refs/heads/main/images/60px-Delve_Biome_Fungal_Caverns.png "Fungal Caverns") | 22.2c | Haunted Tomb | Tangled Fossil | 7.2c
-![Petrified Forest](https://raw.githubusercontent.com/nick-ng/poe-economy/refs/heads/main/images/60px-Delve_Biome_Petrified_Forest.png "Petrified Forest") | 23.3c | Stonewood Hollow | Bloodstained Fossil | 2.7c
-![Abyssal Depths](https://raw.githubusercontent.com/nick-ng/poe-economy/refs/heads/main/images/60px-Delve_Biome_Abyssal_Depths.png "Abyssal Depths") | 19.8c | Crystal Spire | Hollow Fossil | 315.0c
-![Frozen Hollow](https://raw.githubusercontent.com/nick-ng/poe-economy/refs/heads/main/images/60px-Delve_Biome_Frozen_Hollow.png "Frozen Hollow") | 20.8c | Time-Lost Cavern | Glyphic Fossil | 50.5c
-![Magma Fissure](https://raw.githubusercontent.com/nick-ng/poe-economy/refs/heads/main/images/60px-Delve_Biome_Magma_Fissure.png "Magma Fissure") | 11.8c | Molten Cavity | Faceted Fossil | 248.7c
-![Sulfur Vents](https://raw.githubusercontent.com/nick-ng/poe-economy/refs/heads/main/images/60px-Delve_Biome_Sulfur_Vents.png "Sulfur Vents") | 11.5c | Humid Fissure | Fractured Fossil | 41.2c
+![Mines](https://raw.githubusercontent.com/nick-ng/poe-economy/refs/heads/main/images/60px-Delve_Biome_Mines.png "Mines") | 7.7c | - | - | -
+![Fungal Caverns](https://raw.githubusercontent.com/nick-ng/poe-economy/refs/heads/main/images/60px-Delve_Biome_Fungal_Caverns.png "Fungal Caverns") | 18.8c | Haunted Tomb | Tangled Fossil | 6.0c
+![Petrified Forest](https://raw.githubusercontent.com/nick-ng/poe-economy/refs/heads/main/images/60px-Delve_Biome_Petrified_Forest.png "Petrified Forest") | 50.9c | Stonewood Hollow | Bloodstained Fossil | 1.4c
+![Abyssal Depths](https://raw.githubusercontent.com/nick-ng/poe-economy/refs/heads/main/images/60px-Delve_Biome_Abyssal_Depths.png "Abyssal Depths") | 16.9c | Crystal Spire | Hollow Fossil | 362.9c
+![Frozen Hollow](https://raw.githubusercontent.com/nick-ng/poe-economy/refs/heads/main/images/60px-Delve_Biome_Frozen_Hollow.png "Frozen Hollow") | 40.8c | Time-Lost Cavern | Glyphic Fossil | 52.7c
+![Magma Fissure](https://raw.githubusercontent.com/nick-ng/poe-economy/refs/heads/main/images/60px-Delve_Biome_Magma_Fissure.png "Magma Fissure") | 9.8c | Molten Cavity | Faceted Fossil | 185.8c
+![Sulfur Vents](https://raw.githubusercontent.com/nick-ng/poe-economy/refs/heads/main/images/60px-Delve_Biome_Sulfur_Vents.png "Sulfur Vents") | 10.4c | Humid Fissure | Fractured Fossil | 44.4c
 
 ## Bosses
 
@@ -31,44 +31,44 @@ Biome | Average Fossil | Exclusive Node | Exclusive Fossil | Exclusive Price
 
 ![Ahuatotli, the Blind](https://raw.githubusercontent.com/nick-ng/poe-economy/refs/heads/main/images/50px-The_Grand_Architect's_Temple_delve_node_icon.png)
 
-Expected Value: 89.8c
+Expected Value: 97.3c
 
 Item | Chance | Price
 :- | -: | -:
-[Uzaza's Meadow](https://www.poewiki.net/wiki/Uzaza's_Meadow) | 8% | 241c
-[Doryani's Machinarium](https://www.poewiki.net/wiki/Doryani's_Machinarium) | 16% | 180c
+[Uzaza's Meadow](https://www.poewiki.net/wiki/Uzaza's_Meadow) | 8% | 255.1c
+[Doryani's Machinarium](https://www.poewiki.net/wiki/Doryani's_Machinarium) | 16% | 200c
 [Curiosity](https://www.poewiki.net/wiki/Curiosity) | 40% | 90c
+[Ahkeli's Mountain](https://www.poewiki.net/wiki/Ahkeli's_Mountain) | 8% | 54c
 [Putembo's Valley](https://www.poewiki.net/wiki/Putembo's_Valley) | 8% | 40c
-[Ahkeli's Mountain](https://www.poewiki.net/wiki/Ahkeli's_Mountain) | 8% | 20c
-[Cerberus Limb](https://www.poewiki.net/wiki/Cerberus_Limb) | 60% | 1.6c
+[Cerberus Limb](https://www.poewiki.net/wiki/Cerberus_Limb) | 60% | 2.3c
 
 ### [Kurgal, the Blackblooded](https://www.poewiki.net/wiki/Kurgal,_the_Blackblooded "Kurgal, the Blackblooded")
 
 ![Kurgal, the Blackblooded](https://raw.githubusercontent.com/nick-ng/poe-economy/refs/heads/main/images/50px-The_Lich's_Tomb_delve_node_icon.png)
 
-Expected Value: 852.6c
+Expected Value: 836.3c
 
 Item | Chance | Price
 :- | -: | -:
-[Zorath's Eye of the Inevitable](https://www.poewiki.net/wiki/Zorath's_Eye_of_the_Inevitable) | 50% | 1628c
+[Zorath's Eye of the Inevitable](https://www.poewiki.net/wiki/Zorath's_Eye_of_the_Inevitable) | 50% | 1633c
 [Uzaza's Mountain](https://www.poewiki.net/wiki/Uzaza's_Mountain) | 10% | 115c
-[Misery in Darkness](https://www.poewiki.net/wiki/Misery_in_Darkness) | 20% | 104c
-[Ahkeli's Valley](https://www.poewiki.net/wiki/Ahkeli's_Valley) | 10% | 25c
-[Putembo's Meadow](https://www.poewiki.net/wiki/Putembo's_Meadow) | 10% | 18.4c
-[Command of the Pit](https://www.poewiki.net/wiki/Command_of_the_Pit) | 20% | 4.8c
+[Ahkeli's Valley](https://www.poewiki.net/wiki/Ahkeli's_Valley) | 10% | 49c
+[Putembo's Meadow](https://www.poewiki.net/wiki/Putembo's_Meadow) | 10% | 18c
+[Command of the Pit](https://www.poewiki.net/wiki/Command_of_the_Pit) | 20% | 3c
 [Hale Negator](https://www.poewiki.net/wiki/Hale_Negator) | 50% | 2c
+[Misery in Darkness](https://www.poewiki.net/wiki/Misery_in_Darkness) | 20% | 0c
 
 ### [Aul, the Crystal King](https://www.poewiki.net/wiki/Aul,_the_Crystal_King "Aul, the Crystal King")
 
 ![Aul, the Crystal King](https://raw.githubusercontent.com/nick-ng/poe-economy/refs/heads/main/images/50px-The_Crystal_King's_Throne_delve_node_icon.png)
 
-Expected Value: 1193.3c
+Expected Value: 1239.8c
 
 Item | Chance | Price
 :- | -: | -:
-[Uzaza's Valley](https://www.poewiki.net/wiki/Uzaza's_Valley) | 8% | 8632c
-[Crown of the Tyrant](https://www.poewiki.net/wiki/Crown_of_the_Tyrant) | 15% | 2252c
-[Putembo's Mountain](https://www.poewiki.net/wiki/Putembo's_Mountain) | 8% | 1126c
-[Luminous Trove](https://www.poewiki.net/wiki/Luminous_Trove) | 16% | 400c
-[Ahkeli's Meadow](https://www.poewiki.net/wiki/Ahkeli's_Meadow) | 8% | 90c
-[Aul's Uprising](https://www.poewiki.net/wiki/Aul's_Uprising) | 61% | 6c
+[Uzaza's Valley](https://www.poewiki.net/wiki/Uzaza's_Valley) | 8% | 9372c
+[Crown of the Tyrant](https://www.poewiki.net/wiki/Crown_of_the_Tyrant) | 15% | 2243c
+[Putembo's Mountain](https://www.poewiki.net/wiki/Putembo's_Mountain) | 8% | 1125c
+[Luminous Trove](https://www.poewiki.net/wiki/Luminous_Trove) | 16% | 300c
+[Ahkeli's Meadow](https://www.poewiki.net/wiki/Ahkeli's_Meadow) | 8% | 157c
+[Aul's Uprising](https://www.poewiki.net/wiki/Aul's_Uprising) | 61% | 5c
