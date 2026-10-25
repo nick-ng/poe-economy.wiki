@@ -1,32 +1,32 @@
 # Beasts
 
-[Allflame League](https://poe.ninja/poe1/economy/allflame/beasts), fetched at Sun Oct 25 2026 19:11:38 GMT+0000 (Coordinated Universal Time)
+[Allflame League](https://poe.ninja/poe1/economy/allflame/beasts), fetched at Sun Oct 25 2026 22:44:31 GMT+0000 (Coordinated Universal Time)
 
 Yellow Beasts: 4c
 
 
-## Keep (9c - 680c)
+## Keep (8.8c - 683c)
 
 ```
-ck m|cic c|l pl|arru|numu|c ti|ld h|bris|id v|bleb|l cr|aice|l cy|qawa|id w
+ck m|cic c|l pl|arru|numu|bris|ld h|c ti|bleb|id v|aice|l cr|l cy|qawa|id w
 ```
 
 <details><summary> Beast Prices </summary><ul>
-<li>Black Mórrigan: 680c</li>
-<li>Craicic Croaker: 343.9c</li>
-<li>Fenumal Plagued Arachnid: 180c</li>
-<li>Farrul, First of the Plains: 142.7c</li>
+<li>Black Mórrigan: 683c</li>
+<li>Craicic Croaker: 600c</li>
+<li>Fenumal Plagued Arachnid: 306c</li>
+<li>Farrul, First of the Plains: 149c</li>
 <li>Fenumus, First of the Night: 82.5c</li>
-<li>Farric Tiger Alpha: 79.5c</li>
-<li>Wild Hellion Alpha: 61.5c</li>
-<li>Wild Bristle Matron: 59c</li>
-<li>Vivid Vulture: 39c</li>
-<li>Wild Brambleback: 38c</li>
-<li>Primal Crushclaw: 28.4c</li>
-<li>Craiceann, First of the Deep: 26c</li>
-<li>Primal Cystcaller: 25c</li>
+<li>Wild Bristle Matron: 81.7c</li>
+<li>Wild Hellion Alpha: 65c</li>
+<li>Farric Tiger Alpha: 40c</li>
+<li>Wild Brambleback: 40c</li>
+<li>Vivid Vulture: 34c</li>
+<li>Craiceann, First of the Deep: 30c</li>
+<li>Primal Crushclaw: 26c</li>
+<li>Primal Cystcaller: 24c</li>
 <li>Saqawal, First of the Sky: 11.5c</li>
-<li>Vivid Watcher: 9c</li>
+<li>Vivid Watcher: 8.8c</li>
 </ul></details>
 
 ## Borderline
@@ -34,19 +34,19 @@ ck m|cic c|l pl|arru|numu|c ti|ld h|bris|id v|bleb|l cr|aice|l cy|qawa|id w
 There are no worthy beasts
 
 
-## Trash (0.16c - 3.79c)
+## Trash (0.18c - 3.86c)
 
 ```
-al h|ic v|ic l|c wo|e rhe|ne ch|cic m|magm|c sq|ic a|c fl|ex m|ne b|d ab|l sco|c san|ic u|mal d|c wa
+al h|ic v|ic l|c wo|e rhe|ne ch|cic m|magm|c sq|ic a|c fl|ex m|ne b|d ab|c wa|ic u|mal d|l sco|c san
 ```
 
 ```
-c goa|c ch|c fr|ine rho|c pi|al q|c sp|c sh|e vu|al w|c gol|c ga|c ta|ne co|ne re|c sav|l scr
+c goa|c ch|c fr|ine rho|c pi|c sp|c sh|e vu|c gol|c ga|al w|al q|c ta|ne co|ne re|c sav|l scr
 ```
 
 <details><summary> Beast Prices </summary><ul>
-<li>Fenumal Hybrid Arachnid: 3.79c</li>
-<li>Craicic Vassal: 3.16c</li>
+<li>Fenumal Hybrid Arachnid: 3.86c</li>
+<li>Craicic Vassal: 2c</li>
 <li>Farric Lynx Alpha: 2c</li>
 <li>Farric Wolf Alpha: 2c</li>
 <li>Saqawine Rhex: 1.2c</li>
@@ -55,30 +55,30 @@ c goa|c ch|c fr|ine rho|c pi|al q|c sp|c sh|e vu|al w|c gol|c ga|c ta|ne co|ne r
 <li>Farric Magma Hound: 1c</li>
 <li>Craicic Squid: 1c</li>
 <li>Farric Ape: 1c</li>
-<li>Farric Flame Hellion Alpha: 0.92c</li>
+<li>Farric Flame Hellion Alpha: 0.93c</li>
 <li>Primal Rhex Matriarch: 0.74c</li>
 <li>Saqawine Blood Viper: 0.67c</li>
 <li>Vivid Abberarach: 0.66c</li>
-<li>Fenumal Scorpion: 0.62c</li>
-<li>Craicic Sand Spitter: 0.6c</li>
-<li>Farric Ursa: 0.58c</li>
+<li>Craicic Watcher: 0.6c</li>
+<li>Farric Ursa: 0.59c</li>
 <li>Fenumal Devourer: 0.55c</li>
-<li>Craicic Watcher: 0.54c</li>
-<li>Farric Goatman: 0.38c</li>
+<li>Fenumal Scorpion: 0.55c</li>
+<li>Craicic Sand Spitter: 0.51c</li>
+<li>Farric Goatman: 0.39c</li>
 <li>Farric Chieftain: 0.37c</li>
-<li>Farric Frost Hellion Alpha: 0.36c</li>
-<li>Saqawine Rhoa: 0.36c</li>
+<li>Farric Frost Hellion Alpha: 0.35c</li>
+<li>Saqawine Rhoa: 0.35c</li>
 <li>Farric Pit Hound: 0.34c</li>
-<li>Fenumal Queen: 0.33c</li>
-<li>Craicic Spider Crab: 0.33c</li>
+<li>Craicic Spider Crab: 0.32c</li>
 <li>Craicic Shield Crab: 0.3c</li>
-<li>Saqawine Vulture: 0.26c</li>
-<li>Fenumal Widow: 0.26c</li>
-<li>Farric Goliath: 0.25c</li>
-<li>Farric Gargantuan: 0.25c</li>
-<li>Farric Taurus: 0.22c</li>
-<li>Saqawine Cobra: 0.22c</li>
-<li>Saqawine Retch: 0.2c</li>
-<li>Craicic Savage Crab: 0.16c</li>
-<li>Fenumal Scrabbler: 0.16c</li>
+<li>Saqawine Vulture: 0.27c</li>
+<li>Farric Goliath: 0.27c</li>
+<li>Farric Gargantuan: 0.27c</li>
+<li>Fenumal Widow: 0.27c</li>
+<li>Fenumal Queen: 0.25c</li>
+<li>Farric Taurus: 0.24c</li>
+<li>Saqawine Cobra: 0.24c</li>
+<li>Saqawine Retch: 0.22c</li>
+<li>Craicic Savage Crab: 0.18c</li>
+<li>Fenumal Scrabbler: 0.18c</li>
 </ul></details>
