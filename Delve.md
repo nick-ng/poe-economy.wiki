@@ -1,6 +1,6 @@
 # Delve
 
-[Covens League](https://poe.ninja/poe1/economy/covens/fossils), fetched at Sat Nov 14 2026 02:00:22 GMT+0000 (Coordinated Universal Time)
+[Covens League](https://poe.ninja/poe1/economy/covens/fossils), fetched at Sat Nov 14 2026 06:27:51 GMT+0000 (Coordinated Universal Time)
 
 [poewiki](https://www.poewiki.net/wiki/Delve)
 
@@ -8,21 +8,21 @@
 
 Resonator | Chaos | Azurite / Chaos
 :- | -: | -:
-4 socket resonator | 1.0c | -
-1 socket resonator | 2.0c | 150.0
-2 socket resonator | 1.0c | 750.0
-3 socket resonator | 1.0c | 3750.0
+4 socket resonator | 10.6c | -
+1 socket resonator | 0.8c | 376.4
+2 socket resonator | 0.4c | 1821.3
+3 socket resonator | 0.6c | 6562.8
 
 ## Biomes
 
 Biome | Average Fossil | Exclusive Node | Exclusive Fossil | Exclusive Price
 :- | -: | :- | :- | -:
-![Mines](https://raw.githubusercontent.com/nick-ng/poe-economy/refs/heads/main/images/60px-Delve_Biome_Mines.png "Mines") | 1.0c | - | - | -
-![Fungal Caverns](https://raw.githubusercontent.com/nick-ng/poe-economy/refs/heads/main/images/60px-Delve_Biome_Fungal_Caverns.png "Fungal Caverns") | 1.0c | Haunted Tomb | ?? | 1.0c
-![Petrified Forest](https://raw.githubusercontent.com/nick-ng/poe-economy/refs/heads/main/images/60px-Delve_Biome_Petrified_Forest.png "Petrified Forest") | 1.0c | Stonewood Hollow | ?? | 1.0c
-![Abyssal Depths](https://raw.githubusercontent.com/nick-ng/poe-economy/refs/heads/main/images/60px-Delve_Biome_Abyssal_Depths.png "Abyssal Depths") | 1.0c | Crystal Spire | ?? | 1.0c
-![Frozen Hollow](https://raw.githubusercontent.com/nick-ng/poe-economy/refs/heads/main/images/60px-Delve_Biome_Frozen_Hollow.png "Frozen Hollow") | 1.0c | Time-Lost Cavern | ?? | 1.0c
-![Magma Fissure](https://raw.githubusercontent.com/nick-ng/poe-economy/refs/heads/main/images/60px-Delve_Biome_Magma_Fissure.png "Magma Fissure") | 1.0c | Molten Cavity | ?? | 1.0c
+![Mines](https://raw.githubusercontent.com/nick-ng/poe-economy/refs/heads/main/images/60px-Delve_Biome_Mines.png "Mines") | 1.1c | - | - | -
+![Fungal Caverns](https://raw.githubusercontent.com/nick-ng/poe-economy/refs/heads/main/images/60px-Delve_Biome_Fungal_Caverns.png "Fungal Caverns") | 2.1c | Haunted Tomb | ?? | 1.0c
+![Petrified Forest](https://raw.githubusercontent.com/nick-ng/poe-economy/refs/heads/main/images/60px-Delve_Biome_Petrified_Forest.png "Petrified Forest") | 3.8c | Stonewood Hollow | ?? | 1.0c
+![Abyssal Depths](https://raw.githubusercontent.com/nick-ng/poe-economy/refs/heads/main/images/60px-Delve_Biome_Abyssal_Depths.png "Abyssal Depths") | 3.4c | Crystal Spire | ?? | 1.0c
+![Frozen Hollow](https://raw.githubusercontent.com/nick-ng/poe-economy/refs/heads/main/images/60px-Delve_Biome_Frozen_Hollow.png "Frozen Hollow") | 4.1c | Time-Lost Cavern | ?? | 1.0c
+![Magma Fissure](https://raw.githubusercontent.com/nick-ng/poe-economy/refs/heads/main/images/60px-Delve_Biome_Magma_Fissure.png "Magma Fissure") | 1.3c | Molten Cavity | ?? | 1.0c
 ![Sulfur Vents](https://raw.githubusercontent.com/nick-ng/poe-economy/refs/heads/main/images/60px-Delve_Biome_Sulfur_Vents.png "Sulfur Vents") | 1.0c | Humid Fissure | ?? | 1.0c
 
 ## Bosses
