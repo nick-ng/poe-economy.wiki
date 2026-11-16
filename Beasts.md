@@ -1,50 +1,50 @@
 # Beasts
 
-[Covens League](https://poe.ninja/poe1/economy/covens/beasts), fetched at Mon Nov 16 2026 07:07:20 GMT+0000 (Coordinated Universal Time)
+[Covens League](https://poe.ninja/poe1/economy/covens/beasts), fetched at Mon Nov 16 2026 09:44:14 GMT+0000 (Coordinated Universal Time)
 
 
-## Keep (10c - 198c)
+## Keep (10c - 164.1c)
 
 ```
-blac|bris|ld h|c cr|l cy|l pl|id w|bram|arru|id v|aice|c ti|numu
+blac|bris|ld h|l cy|c cr|id w|bram|l pl|arru|id v|aice|numu
 ```
 
 <details><summary> Beast Prices </summary><ul>
-<li>Black Mórrigan: 198c</li>
-<li>Wild Bristle Matron: 140c</li>
-<li>Wild Hellion Alpha: 88c</li>
-<li>Craicic Croaker: 60.2c</li>
+<li>Black Mórrigan: 164.1c</li>
+<li>Wild Bristle Matron: 137.4c</li>
+<li>Wild Hellion Alpha: 93c</li>
 <li>Primal Cystcaller: 55c</li>
-<li>Fenumal Plagued Arachnid: 50c</li>
-<li>Vivid Watcher: 44.6c</li>
-<li>Wild Brambleback: 42c</li>
-<li>Farrul, First of the Plains: 22.3c</li>
-<li>Vivid Vulture: 18c</li>
-<li>Craiceann, First of the Deep: 14c</li>
-<li>Farric Tiger Alpha: 11c</li>
+<li>Craicic Croaker: 42c</li>
+<li>Vivid Watcher: 40c</li>
+<li>Wild Brambleback: 39c</li>
+<li>Fenumal Plagued Arachnid: 34c</li>
+<li>Farrul, First of the Plains: 22c</li>
+<li>Vivid Vulture: 20c</li>
+<li>Craiceann, First of the Deep: 15c</li>
 <li>Fenumus, First of the Night: 10c</li>
 </ul></details>
 
 ## Borderline (2c - 7c)
 
 ```
-sand|l cr|al r|qawa|d ab|c sq|c pi|ic l|ne v|c wo|ic v|cic m|e rhe
+c ti|sand|al r|qawa|l cr|ic l|ne v|c wo|c sq|d ab|ic v|cic m|e rhe|c pi
 ```
 
 <details><summary> Beast Prices </summary><ul>
+<li>Farric Tiger Alpha: 7c</li>
 <li>Craicic Sand Spitter: 7c</li>
-<li>Primal Crushclaw: 7c</li>
-<li>Primal Rhex Matriarch: 6.3c</li>
+<li>Primal Rhex Matriarch: 6c</li>
 <li>Saqawal, First of the Sky: 5c</li>
-<li>Vivid Abberarach: 4.8c</li>
-<li>Craicic Squid: 4c</li>
-<li>Farric Pit Hound: 4c</li>
+<li>Primal Crushclaw: 5c</li>
 <li>Farric Lynx Alpha: 3c</li>
 <li>Saqawine Vulture: 3c</li>
 <li>Farric Wolf Alpha: 3c</li>
+<li>Craicic Squid: 3c</li>
+<li>Vivid Abberarach: 3c</li>
 <li>Craicic Vassal: 2c</li>
 <li>Craicic Maw: 2c</li>
 <li>Saqawine Rhex: 2c</li>
+<li>Farric Pit Hound: 2c</li>
 </ul></details>
 
 ## Trash (1c)
