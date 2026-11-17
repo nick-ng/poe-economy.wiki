@@ -1,6 +1,6 @@
 # Delve
 
-[Covens League](https://poe.ninja/poe1/economy/covens/fossils), fetched at Tue Nov 17 2026 02:56:12 GMT+0000 (Coordinated Universal Time)
+[Covens League](https://poe.ninja/poe1/economy/covens/fossils), fetched at Tue Nov 17 2026 03:03:32 GMT+0000 (Coordinated Universal Time)
 
 [poewiki](https://www.poewiki.net/wiki/Delve)
 
@@ -31,12 +31,12 @@ Biome | Average Fossil | Exclusive Node | Exclusive Fossil | Exclusive Price
 
 ![Ahuatotli, the Blind](https://raw.githubusercontent.com/nick-ng/poe-economy/refs/heads/main/images/50px-The_Grand_Architect's_Temple_delve_node_icon.png)
 
-Expected Value: 18.2c
+Expected Value: 18.6c
 
 Item | Chance | Price
 :- | -: | -:
 [Doryani's Machinarium](https://www.poewiki.net/wiki/Doryani's_Machinarium) | 16% | 40c
-[Uzaza's Meadow](https://www.poewiki.net/wiki/Uzaza's_Meadow) | 8% | 35c
+[Uzaza's Meadow](https://www.poewiki.net/wiki/Uzaza's_Meadow) | 8% | 39.9c
 [Putembo's Valley](https://www.poewiki.net/wiki/Putembo's_Valley) | 8% | 20c
 [Curiosity](https://www.poewiki.net/wiki/Curiosity) | 40% | 14c
 [Ahkeli's Mountain](https://www.poewiki.net/wiki/Ahkeli's_Mountain) | 8% | 7c
@@ -46,13 +46,13 @@ Item | Chance | Price
 
 ![Kurgal, the Blackblooded](https://raw.githubusercontent.com/nick-ng/poe-economy/refs/heads/main/images/50px-The_Lich's_Tomb_delve_node_icon.png)
 
-Expected Value: 621.4c
+Expected Value: 622.4c
 
 Item | Chance | Price
 :- | -: | -:
 [Zorath's Eye of the Inevitable](https://www.poewiki.net/wiki/Zorath's_Eye_of_the_Inevitable) | 50% | 1201c
-[Uzaza's Mountain](https://www.poewiki.net/wiki/Uzaza's_Mountain) | 10% | 119.9c
-[Command of the Pit](https://www.poewiki.net/wiki/Command_of_the_Pit) | 20% | 25c
+[Uzaza's Mountain](https://www.poewiki.net/wiki/Uzaza's_Mountain) | 10% | 140c
+[Command of the Pit](https://www.poewiki.net/wiki/Command_of_the_Pit) | 20% | 20c
 [Putembo's Meadow](https://www.poewiki.net/wiki/Putembo's_Meadow) | 10% | 11.4c
 [Ahkeli's Valley](https://www.poewiki.net/wiki/Ahkeli's_Valley) | 10% | 10c
 [Misery in Darkness](https://www.poewiki.net/wiki/Misery_in_Darkness) | 20% | 6.4c
@@ -62,13 +62,13 @@ Item | Chance | Price
 
 ![Aul, the Crystal King](https://raw.githubusercontent.com/nick-ng/poe-economy/refs/heads/main/images/50px-The_Crystal_King's_Throne_delve_node_icon.png)
 
-Expected Value: 613.9c
+Expected Value: 655.1c
 
 Item | Chance | Price
 :- | -: | -:
-[Crown of the Tyrant](https://www.poewiki.net/wiki/Crown_of_the_Tyrant) | 15% | 2635c
-[Uzaza's Valley](https://www.poewiki.net/wiki/Uzaza's_Valley) | 8% | 1442c
+[Crown of the Tyrant](https://www.poewiki.net/wiki/Crown_of_the_Tyrant) | 15% | 2976c
+[Uzaza's Valley](https://www.poewiki.net/wiki/Uzaza's_Valley) | 8% | 1395c
 [Putembo's Mountain](https://www.poewiki.net/wiki/Putembo's_Mountain) | 8% | 310c
-[Ahkeli's Meadow](https://www.poewiki.net/wiki/Ahkeli's_Meadow) | 8% | 119c
-[Aul's Uprising](https://www.poewiki.net/wiki/Aul's_Uprising) | 61% | 90c
+[Ahkeli's Meadow](https://www.poewiki.net/wiki/Ahkeli's_Meadow) | 8% | 117.7c
 [Luminous Trove](https://www.poewiki.net/wiki/Luminous_Trove) | 16% | 87.97c
+[Aul's Uprising](https://www.poewiki.net/wiki/Aul's_Uprising) | 61% | 80c

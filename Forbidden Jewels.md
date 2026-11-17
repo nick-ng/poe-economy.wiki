@@ -1,6 +1,6 @@
 # Forbidden Jewels
 
-[Covens League](https://poe.ninja/poe1/economy/covens/forbidden-jewels), fetched at Tue Nov 17 2026 02:56:12 GMT+0000 (Coordinated Universal Time)
+[Covens League](https://poe.ninja/poe1/economy/covens/forbidden-jewels), fetched at Tue Nov 17 2026 03:03:32 GMT+0000 (Coordinated Universal Time)
 
 For builds that want Forbidden jewels of their own ascendancy, this can help you find the cheapest set to buy
 

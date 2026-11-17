@@ -1,6 +1,6 @@
 # Beasts
 
-[Covens League](https://poe.ninja/poe1/economy/covens/beasts), fetched at Tue Nov 17 2026 02:56:11 GMT+0000 (Coordinated Universal Time)
+[Covens League](https://poe.ninja/poe1/economy/covens/beasts), fetched at Tue Nov 17 2026 03:03:32 GMT+0000 (Coordinated Universal Time)
 
 
 ## Keep (18c - 200c)
