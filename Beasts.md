@@ -1,24 +1,24 @@
 # Beasts
 
-[Covens League](https://poe.ninja/poe1/economy/covens/beasts), fetched at Thu Nov 19 2026 01:30:22 GMT+0000 (Coordinated Universal Time)
+[Covens League](https://poe.ninja/poe1/economy/covens/beasts), fetched at Thu Nov 19 2026 01:57:02 GMT+0000 (Coordinated Universal Time)
 
 
-## Keep (12c - 220c)
+## Keep (12c - 225c)
 
 ```
 bris|l pl|ld h|c cr|blac|l cy|bram|numu|id w|arru|aice|qawa|l cr|id v
 ```
 
 <details><summary> Beast Prices </summary><ul>
-<li>Wild Bristle Matron: 220c</li>
+<li>Wild Bristle Matron: 225c</li>
 <li>Fenumal Plagued Arachnid: 200c</li>
-<li>Wild Hellion Alpha: 139.9c</li>
-<li>Craicic Croaker: 121.2c</li>
-<li>Black Mórrigan: 92c</li>
-<li>Primal Cystcaller: 64c</li>
-<li>Wild Brambleback: 50.8c</li>
+<li>Wild Hellion Alpha: 136.2c</li>
+<li>Craicic Croaker: 125c</li>
+<li>Black Mórrigan: 90.6c</li>
+<li>Primal Cystcaller: 65c</li>
+<li>Wild Brambleback: 51.6c</li>
 <li>Fenumus, First of the Night: 38c</li>
-<li>Vivid Watcher: 34c</li>
+<li>Vivid Watcher: 33c</li>
 <li>Farrul, First of the Plains: 30c</li>
 <li>Craiceann, First of the Deep: 30c</li>
 <li>Saqawal, First of the Sky: 25c</li>
@@ -26,21 +26,21 @@ bris|l pl|ld h|c cr|blac|l cy|bram|numu|id w|arru|aice|qawa|l cr|id v
 <li>Vivid Vulture: 12c</li>
 </ul></details>
 
-## Borderline (2c - 8c)
+## Borderline (2c - 7.7c)
 
 ```
-c ti|d ab|ic v|al h|c wo|sand|al r|ic l|c sq|ic a|ne v|e rhe|c sp
+c ti|d ab|ic v|c wo|sand|al r|ic l|al h|c sq|ic a|ne v|e rhe|c sp
 ```
 
 <details><summary> Beast Prices </summary><ul>
-<li>Farric Tiger Alpha: 8c</li>
-<li>Vivid Abberarach: 4.8c</li>
+<li>Farric Tiger Alpha: 7.7c</li>
+<li>Vivid Abberarach: 5c</li>
 <li>Craicic Vassal: 4c</li>
-<li>Fenumal Hybrid Arachnid: 4c</li>
 <li>Farric Wolf Alpha: 4c</li>
 <li>Craicic Sand Spitter: 4c</li>
 <li>Primal Rhex Matriarch: 4c</li>
 <li>Farric Lynx Alpha: 3c</li>
+<li>Fenumal Hybrid Arachnid: 3c</li>
 <li>Craicic Squid: 3c</li>
 <li>Farric Ape: 3c</li>
 <li>Saqawine Vulture: 2c</li>
