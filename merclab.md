@@ -1,6 +1,6 @@
 # merclab
 
-[Covens League](https://poe.ninja/poe1/economy/covens/skill-gems), fetched at Fri Nov 20 2026 17:08:34 GMT+0000 (Coordinated Universal Time)
+[Covens League](https://poe.ninja/poe1/economy/covens/skill-gems), fetched at Fri Nov 20 2026 17:18:39 GMT+0000 (Coordinated Universal Time)
 
 The following prices are for gem level < 20 and quality < 20
 
