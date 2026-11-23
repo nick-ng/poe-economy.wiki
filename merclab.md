@@ -1,121 +1,123 @@
 # merclab
 
-[Covens League](https://poe.ninja/poe1/economy/covens/skill-gems), fetched at Mon Nov 23 2026 10:46:52 GMT+0000 (Coordinated Universal Time)
+[Covens League](https://poe.ninja/poe1/economy/covens/skill-gems), fetched at Mon Nov 23 2026 20:27:56 GMT+0000 (Coordinated Universal Time)
 
 The following prices are for gem level < 20 and quality < 20
 
-## Transform a Skill Gem to be a random Transfigured Gem of the same colour - 89.1c
+## Transform a Skill Gem to be a random Transfigured Gem of the same colour - 88.9c
 
 Colour | Top 5 | EV
 :- | :- | -:
-🔴 red | [Summon Stone Golem of Safeguarding (350.0c)](https://poe.ninja/economy/covens/skill-gems/summon-stone-golem-of-safeguarding-1), [Reap of Butchery (248.3c)](https://poe.ninja/economy/covens/skill-gems/reap-of-butchery-1), [Smite of Divine Judgement (198.5c)](https://poe.ninja/economy/covens/skill-gems/smite-of-divine-judgement-1), [Static Strike of Gathering Lightning (180.0c)](https://poe.ninja/economy/covens/skill-gems/static-strike-of-gathering-lightning-1), [Ground Slam of Earthshaking (120.0c)](https://poe.ninja/economy/covens/skill-gems/ground-slam-of-earthshaking-1) | 89.1c
-🟢 green | [Ethereal Knives of the Massacre (595.5c)](https://poe.ninja/economy/covens/skill-gems/ethereal-knives-of-the-massacre-1), [Animate Weapon of Ranged Arms (397.0c)](https://poe.ninja/economy/covens/skill-gems/animate-weapon-of-ranged-arms-1), [Cyclone of Tumult (178.1c)](https://poe.ninja/economy/covens/skill-gems/cyclone-of-tumult-1), [Dual Strike of Ambidexterity (80.0c)](https://poe.ninja/economy/covens/skill-gems/dual-strike-of-ambidexterity-1), [Detonate Dead of Scavenging (79.0c)](https://poe.ninja/economy/covens/skill-gems/detonate-dead-of-scavenging-1) | 61.0c
-🔵 blue | [Frostblink of Wintry Blast (365.0c)](https://poe.ninja/economy/covens/skill-gems/frostblink-of-wintry-blast-1), [Storm Burst of Repulsion (198.5c)](https://poe.ninja/economy/covens/skill-gems/storm-burst-of-repulsion-1), [Lightning Tendrils of Eccentricity (190.0c)](https://poe.ninja/economy/covens/skill-gems/lightning-tendrils-of-eccentricity-1), [Righteous Fire of Arcane Devotion (190.0c)](https://poe.ninja/economy/covens/skill-gems/righteous-fire-of-arcane-devotion-1), [Scorching Ray of Immolation (170.0c)](https://poe.ninja/economy/covens/skill-gems/scorching-ray-of-immolation-1) | 49.1c
+🔴 red | [Summon Stone Golem of Safeguarding (348.2c)](https://poe.ninja/economy/covens/skill-gems/summon-stone-golem-of-safeguarding-1), [Reap of Butchery (300.0c)](https://poe.ninja/economy/covens/skill-gems/reap-of-butchery-1), [Static Strike of Gathering Lightning (179.4c)](https://poe.ninja/economy/covens/skill-gems/static-strike-of-gathering-lightning-1), [Volcanic Fissure of Snaking (130.0c)](https://poe.ninja/economy/covens/skill-gems/volcanic-fissure-of-snaking-1), [Smite of Divine Judgement (113.4c)](https://poe.ninja/economy/covens/skill-gems/smite-of-divine-judgement-1) | 88.9c
+🟢 green | [Ethereal Knives of the Massacre (762.4c)](https://poe.ninja/economy/covens/skill-gems/ethereal-knives-of-the-massacre-1), [Animate Weapon of Ranged Arms (240.0c)](https://poe.ninja/economy/covens/skill-gems/animate-weapon-of-ranged-arms-1), [Cyclone of Tumult (180.0c)](https://poe.ninja/economy/covens/skill-gems/cyclone-of-tumult-1), [Detonate Dead of Scavenging (75.0c)](https://poe.ninja/economy/covens/skill-gems/detonate-dead-of-scavenging-1), [Dual Strike of Ambidexterity (58.0c)](https://poe.ninja/economy/covens/skill-gems/dual-strike-of-ambidexterity-1) | 60.4c
+🔵 blue | [Frostblink of Wintry Blast (571.8c)](https://poe.ninja/economy/covens/skill-gems/frostblink-of-wintry-blast-1), [Storm Burst of Repulsion (245.4c)](https://poe.ninja/economy/covens/skill-gems/storm-burst-of-repulsion-1), [Righteous Fire of Arcane Devotion (219.2c)](https://poe.ninja/economy/covens/skill-gems/righteous-fire-of-arcane-devotion-1), [Lightning Tendrils of Eccentricity (190.0c)](https://poe.ninja/economy/covens/skill-gems/lightning-tendrils-of-eccentricity-1), [Scorching Ray of Immolation (175.0c)](https://poe.ninja/economy/covens/skill-gems/scorching-ray-of-immolation-1) | 56.5c
 
-## Transform a non-Transfigured Skill Gem to a Transfigured version - 595.5c
+## Transform a non-Transfigured Skill Gem to a Transfigured version - 762.4c
 Normal Gem | # | Transfigured Gems | EV
  :- | -: | :- | -: 
-[Ethereal Knives](https://www.poewiki.net/wiki/Ethereal_Knives) | 2 | [Ethereal Knives of the Massacre (595.5c)](https://poe.ninja/economy/covens/skill-gems/ethereal-knives-of-the-massacre-1), [Ethereal Knives of Lingering Blades (3.0c)](https://poe.ninja/economy/covens/skill-gems/ethereal-knives-of-lingering-blades-1) | 595.5c
-[Animate Weapon](https://www.poewiki.net/wiki/Animate_Weapon) | 2 | [Animate Weapon of Ranged Arms (397.0c)](https://poe.ninja/economy/covens/skill-gems/animate-weapon-of-ranged-arms-1), [Animate Weapon of Self Reflection (1.0c)](https://poe.ninja/economy/covens/skill-gems/animate-weapon-of-self-reflection-1) | 397.0c
-[Frostblink](https://www.poewiki.net/wiki/Frostblink) | 1 | [Frostblink of Wintry Blast (365.0c)](https://poe.ninja/economy/covens/skill-gems/frostblink-of-wintry-blast-1) | 365.0c
-[Summon Stone Golem](https://www.poewiki.net/wiki/Summon_Stone_Golem) | 2 | [Summon Stone Golem of Safeguarding (350.0c)](https://poe.ninja/economy/covens/skill-gems/summon-stone-golem-of-safeguarding-1), [Summon Stone Golem of Hordes (3.0c)](https://poe.ninja/economy/covens/skill-gems/summon-stone-golem-of-hordes-1) | 350.0c
-[Reap](https://www.poewiki.net/wiki/Reap) | 1 | [Reap of Butchery (248.3c)](https://poe.ninja/economy/covens/skill-gems/reap-of-butchery-1) | 248.3c
-[Smite](https://www.poewiki.net/wiki/Smite) | 1 | [Smite of Divine Judgement (198.5c)](https://poe.ninja/economy/covens/skill-gems/smite-of-divine-judgement-1) | 198.5c
-[Storm Burst](https://www.poewiki.net/wiki/Storm_Burst) | 1 | [Storm Burst of Repulsion (198.5c)](https://poe.ninja/economy/covens/skill-gems/storm-burst-of-repulsion-1) | 198.5c
-[Lightning Tendrils](https://www.poewiki.net/wiki/Lightning_Tendrils) | 2 | [Lightning Tendrils of Eccentricity (190.0c)](https://poe.ninja/economy/covens/skill-gems/lightning-tendrils-of-eccentricity-1), [Lightning Tendrils of Escalation (32.4c)](https://poe.ninja/economy/covens/skill-gems/lightning-tendrils-of-escalation-1) | 190.0c
-[Righteous Fire](https://www.poewiki.net/wiki/Righteous_Fire) | 1 | [Righteous Fire of Arcane Devotion (190.0c)](https://poe.ninja/economy/covens/skill-gems/righteous-fire-of-arcane-devotion-1) | 190.0c
-[Static Strike](https://www.poewiki.net/wiki/Static_Strike) | 1 | [Static Strike of Gathering Lightning (180.0c)](https://poe.ninja/economy/covens/skill-gems/static-strike-of-gathering-lightning-1) | 180.0c
+[Ethereal Knives](https://www.poewiki.net/wiki/Ethereal_Knives) | 2 | [Ethereal Knives of the Massacre (762.4c)](https://poe.ninja/economy/covens/skill-gems/ethereal-knives-of-the-massacre-1), [Ethereal Knives of Lingering Blades (3.0c)](https://poe.ninja/economy/covens/skill-gems/ethereal-knives-of-lingering-blades-1) | 762.4c
+[Frostblink](https://www.poewiki.net/wiki/Frostblink) | 1 | [Frostblink of Wintry Blast (571.8c)](https://poe.ninja/economy/covens/skill-gems/frostblink-of-wintry-blast-1) | 571.8c
+[Summon Stone Golem](https://www.poewiki.net/wiki/Summon_Stone_Golem) | 2 | [Summon Stone Golem of Safeguarding (348.2c)](https://poe.ninja/economy/covens/skill-gems/summon-stone-golem-of-safeguarding-1), [Summon Stone Golem of Hordes (4.0c)](https://poe.ninja/economy/covens/skill-gems/summon-stone-golem-of-hordes-1) | 348.2c
+[Reap](https://www.poewiki.net/wiki/Reap) | 1 | [Reap of Butchery (300.0c)](https://poe.ninja/economy/covens/skill-gems/reap-of-butchery-1) | 300.0c
+[Storm Burst](https://www.poewiki.net/wiki/Storm_Burst) | 1 | [Storm Burst of Repulsion (245.4c)](https://poe.ninja/economy/covens/skill-gems/storm-burst-of-repulsion-1) | 245.4c
+[Animate Weapon](https://www.poewiki.net/wiki/Animate_Weapon) | 2 | [Animate Weapon of Ranged Arms (240.0c)](https://poe.ninja/economy/covens/skill-gems/animate-weapon-of-ranged-arms-1), [Animate Weapon of Self Reflection (1.0c)](https://poe.ninja/economy/covens/skill-gems/animate-weapon-of-self-reflection-1) | 240.0c
+[Righteous Fire](https://www.poewiki.net/wiki/Righteous_Fire) | 1 | [Righteous Fire of Arcane Devotion (219.2c)](https://poe.ninja/economy/covens/skill-gems/righteous-fire-of-arcane-devotion-1) | 219.2c
+[Lightning Tendrils](https://www.poewiki.net/wiki/Lightning_Tendrils) | 2 | [Lightning Tendrils of Eccentricity (190.0c)](https://poe.ninja/economy/covens/skill-gems/lightning-tendrils-of-eccentricity-1), [Lightning Tendrils of Escalation (39.0c)](https://poe.ninja/economy/covens/skill-gems/lightning-tendrils-of-escalation-1) | 190.0c
+[Cyclone](https://www.poewiki.net/wiki/Cyclone) | 1 | [Cyclone of Tumult (180.0c)](https://poe.ninja/economy/covens/skill-gems/cyclone-of-tumult-1) | 180.0c
+[Static Strike](https://www.poewiki.net/wiki/Static_Strike) | 1 | [Static Strike of Gathering Lightning (179.4c)](https://poe.ninja/economy/covens/skill-gems/static-strike-of-gathering-lightning-1) | 179.4c
 
 <details><summary> All Gems </summary>
 
 ```
-- 595.5 Ethereal Knives (2, Ethereal Knives of the Massacre, Ethereal Knives of Lingering Blades)
-- 397.0 Animate Weapon (2, Animate Weapon of Ranged Arms, Animate Weapon of Self Reflection)
-- 365.0 Frostblink (1, Frostblink of Wintry Blast)
-- 350.0 Summon Stone Golem (2, Summon Stone Golem of Safeguarding, Summon Stone Golem of Hordes)
-- 248.3 Reap (1, Reap of Butchery)
-- 198.5 Smite (1, Smite of Divine Judgement)
-- 198.5 Storm Burst (1, Storm Burst of Repulsion)
+- 762.4 Ethereal Knives (2, Ethereal Knives of the Massacre, Ethereal Knives of Lingering Blades)
+- 571.8 Frostblink (1, Frostblink of Wintry Blast)
+- 348.2 Summon Stone Golem (2, Summon Stone Golem of Safeguarding, Summon Stone Golem of Hordes)
+- 300.0 Reap (1, Reap of Butchery)
+- 245.4 Storm Burst (1, Storm Burst of Repulsion)
+- 240.0 Animate Weapon (2, Animate Weapon of Ranged Arms, Animate Weapon of Self Reflection)
+- 219.2 Righteous Fire (1, Righteous Fire of Arcane Devotion)
 - 190.0 Lightning Tendrils (2, Lightning Tendrils of Eccentricity, Lightning Tendrils of Escalation)
-- 190.0 Righteous Fire (1, Righteous Fire of Arcane Devotion)
-- 180.0 Static Strike (1, Static Strike of Gathering Lightning)
-- 178.1 Cyclone (1, Cyclone of Tumult)
-- 170.0 Scorching Ray (1, Scorching Ray of Immolation)
-- 140.0 Spark (2, Spark of the Nova, Spark of Unpredictability)
-- 120.0 Ground Slam (1, Ground Slam of Earthshaking)
-- 110.0 Summon Holy Relic (1, Summon Holy Relic of Conviction)
-- 100.0 Volcanic Fissure (1, Volcanic Fissure of Snaking)
-- 85.0 Kinetic Blast (1, Kinetic Blast of Clustering)
-- 80.0 Dual Strike (1, Dual Strike of Ambidexterity)
-- 79.0 Detonate Dead (2, Detonate Dead of Scavenging, Detonate Dead of Chain Reaction)
-- 66.2 Firestorm (2, Firestorm of Pelting, Firestorm of Meteors)
-- 34.2 Bladefall (2, Bladefall of Impaling, Bladefall of Volleys)
-- 30.0 Viper Strike (1, Viper Strike of the Mamba)
+- 180.0 Cyclone (1, Cyclone of Tumult)
+- 179.4 Static Strike (1, Static Strike of Gathering Lightning)
+- 175.0 Scorching Ray (1, Scorching Ray of Immolation)
+- 130.0 Volcanic Fissure (1, Volcanic Fissure of Snaking)
+- 113.4 Smite (1, Smite of Divine Judgement)
+- 110.0 Firestorm (2, Firestorm of Pelting, Firestorm of Meteors)
+- 108.0 Ground Slam (1, Ground Slam of Earthshaking)
+- 100.0 Kinetic Blast (1, Kinetic Blast of Clustering)
+- 100.0 Summon Holy Relic (1, Summon Holy Relic of Conviction)
+- 75.0 Detonate Dead (2, Detonate Dead of Scavenging, Detonate Dead of Chain Reaction)
+- 58.0 Dual Strike (1, Dual Strike of Ambidexterity)
+- 35.0 Bladefall (2, Bladefall of Impaling, Bladefall of Volleys)
+- 35.0 Spark (2, Spark of the Nova, Spark of Unpredictability)
 - 30.0 Volatile Dead (2, Volatile Dead of Seething, Volatile Dead of Confinement)
 - 25.0 Fireball (1, Fireball of Radiation)
-- 23.0 Elemental Hit (1, Elemental Hit of the Spectrum)
+- 21.5 Arc (6, Arc of Oscillating, Arcanist Brand, Arcane Cloak, Arctic Armour, Arc of Surging, Arcane Link)
+- 20.0 Dominating Blow (1, Dominating Blow of Inspiring)
+- 20.0 Elemental Hit (1, Elemental Hit of the Spectrum)
 - 20.0 Lancing Steel (1, Lancing Steel of Spraying)
 - 20.0 Poisonous Concoction (1, Poisonous Concoction of Bouncing)
+- 20.0 Viper Strike (1, Viper Strike of the Mamba)
 - 20.0 Purifying Flame (1, Purifying Flame of Revelations)
 - 20.0 Summon Carrion Golem (2, Summon Carrion Golem of Hordes, Summon Carrion Golem of Scavenging)
-- 15.0 Arc (6, Arc of Oscillating, Arcanist Brand, Arcane Cloak, Arctic Armour, Arc of Surging, Arcane Link)
-- 15.0 Flame Surge (1, Flame Surge of Combusting)
-- 14.0 Cremation (2, Cremation of the Volcano, Cremation of Exhuming)
-- 10.0 Animate Guardian (1, Animate Guardian of Smiting)
-- 10.0 Dominating Blow (1, Dominating Blow of Inspiring)
+- 16.0 Flame Surge (1, Flame Surge of Combusting)
+- 12.8 Reave (1, Reave of Refraction)
+- 12.2 Cremation (2, Cremation of the Volcano, Cremation of Exhuming)
+- 11.2 Lacerate (2, Lacerate of Butchering, Lacerate of Haemorrhage)
 - 10.0 Exsanguinate (1, Exsanguinate of Transmission)
+- 10.0 Leap Slam (1, Leap Slam of Groundbreaking)
 - 10.0 Ice Shot (1, Ice Shot of Penetration)
-- 10.0 Lacerate (2, Lacerate of Butchering, Lacerate of Haemorrhage)
-- 10.0 Reave (1, Reave of Refraction)
-- 9.6 Boneshatter (2, Boneshatter of Complex Trauma, Boneshatter of Carnage)
-- 9.0 Raise Zombie (2, Raise Zombie of Slamming, Raise Zombie of Falling)
-- 8.0 Leap Slam (1, Leap Slam of Groundbreaking)
-- 8.0 Ball Lightning (2, Ball Lightning of Static, Ball Lightning of Orbiting)
+- 9.6 Forbidden Rite (1, Forbidden Rite of Soul Sacrifice)
+- 9.0 Animate Guardian (1, Animate Guardian of Smiting)
+- 9.0 Boneshatter (2, Boneshatter of Complex Trauma, Boneshatter of Carnage)
+- 8.0 Ball Lightning (2, Ball Lightning of Orbiting, Ball Lightning of Static)
 - 8.0 Blight (2, Blight of Contagion, Blight of Atrophy)
+- 8.0 Raise Zombie (2, Raise Zombie of Slamming, Raise Zombie of Falling)
+- 7.0 Molten Strike (1, Molten Strike of the Zenith)
 - 7.0 Rage Vortex (1, Rage Vortex of Berserking)
-- 7.0 Essence Drain (2, Essence Drain of Wickedness, Essence Drain of Desperation)
-- 7.0 Forbidden Rite (1, Forbidden Rite of Soul Sacrifice)
-- 5.5 Discharge (1, Discharge of Misery)
+- 6.2 Flame Dash (1, Flame Dash of Return)
 - 5.0 Bladestorm (1, Bladestorm of Uncertainty)
-- 5.0 Molten Strike (1, Molten Strike of the Zenith)
+- 5.0 Consecrated Path (1, Consecrated Path of Endurance)
 - 5.0 Summon Flame Golem (2, Summon Flame Golem of Hordes, Summon Flame Golem of the Meteor)
 - 5.0 Double Strike (2, Double Strike of Momentum, Double Strike of Impaling)
-- 5.0 Lightning Strike (1, Lightning Strike of Arcing)
 - 5.0 Tornado (3, Tornado of Elemental Turbulence, Tornado Shot, Tornado Shot of Cloudburst)
+- 5.0 Toxic Rain (2, Toxic Rain of Withering, Toxic Rain of Sporeburst)
 - 5.0 Blade Blast (2, Blade Blast of Unloading, Blade Blast of Dagger Detonation)
+- 5.0 Essence Drain (2, Essence Drain of Wickedness, Essence Drain of Desperation)
 - 5.0 Hexblast (2, Hexblast of Contradiction, Hexblast of Havoc)
 - 5.0 Ice Nova (2, Ice Nova of Frostbolts, Ice Nova of Deep Freeze)
-- 5.0 Icicle Mine (2, Icicle Mine of Fanning, Icicle Mine of Sabotage)
 - 5.0 Incinerate (2, Incinerate of Venting, Incinerate of Expanse)
+- 5.0 Shock Nova (1, Shock Nova of Procession)
 - 5.0 Soulrend (2, Soulrend of Reaping, Soulrend of the Spiral)
-- 5.0 Summon Reaper (2, Summon Reaper of Revenants, Summon Reaper of Eviscerating)
-- 5.0 Summon Skeletons (2, Summon Skeletons of Mages, Summon Skeletons of Archers)
-- 4.8 Pyroclast Mine (1, Pyroclast Mine of Sabotage)
-- 4.0 Consecrated Path (1, Consecrated Path of Endurance)
+- 4.7 Discharge (1, Discharge of Misery)
+- 4.0 Barrage (1, Barrage of Volley Fire)
 - 4.0 Frenzy (1, Frenzy of Onslaught)
+- 4.0 Lightning Strike (1, Lightning Strike of Arcing)
+- 4.0 Mirror Arrow (2, Mirror Arrow of Bombarding Clones, Mirror Arrow of Prismatic Clones)
 - 4.0 Rain of Arrows (2, Rain of Arrows of Saturation, Rain of Arrows of Artillery)
-- 4.0 Toxic Rain (2, Toxic Rain of Withering, Toxic Rain of Sporeburst)
 - 4.0 Bane (1, Bane of Condemnation)
 - 4.0 Bodyswap (1, Bodyswap of Sacrifice)
 - 4.0 Creeping Frost (1, Creeping Frost of Floes)
-- 4.0 Flame Dash (1, Flame Dash of Return)
 - 4.0 Glacial Cascade (1, Glacial Cascade of the Fissure)
+- 4.0 Icicle Mine (2, Icicle Mine of Fanning, Icicle Mine of Sabotage)
 - 4.0 Penance Brand (2, Penance Brand of Dissipation, Penance Brand of Conduction)
-- 4.0 Shock Nova (1, Shock Nova of Procession)
+- 4.0 Pyroclast Mine (1, Pyroclast Mine of Sabotage)
 - 4.0 Summon Chaos Golem (2, Summon Chaos Golem of the Maelström, Summon Chaos Golem of Hordes)
-- 3.6 Blink Arrow (2, Blink Arrow of Bombarding Clones, Blink Arrow of Prismatic Clones)
+- 4.0 Summon Raging Spirit (1, Summon Raging Spirit of Enormity)
+- 4.0 Summon Reaper (2, Summon Reaper of Revenants, Summon Reaper of Eviscerating)
+- 4.0 Summon Skeletons (2, Summon Skeletons of Mages, Summon Skeletons of Archers)
 - 3.0 Absolution (1, Absolution of Inspiring)
-- 3.0 Barrage (1, Barrage of Volley Fire)
-- 3.0 Mirror Arrow (2, Mirror Arrow of Bombarding Clones, Mirror Arrow of Prismatic Clones)
+- 3.0 Blink Arrow (2, Blink Arrow of Bombarding Clones, Blink Arrow of Prismatic Clones)
 - 3.0 Scourge Arrow (1, Scourge Arrow of Menace)
-- 3.0 Crackling Lance (2, Crackling Lance of Branching, Crackling Lance of Disintegration)
+- 3.0 Wild Strike (1, Wild Strike of Extremes)
+- 3.0 Crackling Lance (2, Crackling Lance of Disintegration, Crackling Lance of Branching)
 - 3.0 Ice Spear (1, Ice Spear of Splitting)
 - 3.0 Storm Rain (2, Storm Rain of the Conduit, Storm Rain of the Fence)
-- 3.0 Summon Raging Spirit (1, Summon Raging Spirit of Enormity)
 - 3.0 Void Sphere (1, Void Sphere of Rending)
 - 3.0 Vortex (1, Vortex of Projection)
-- 2.8 Wild Strike (1, Wild Strike of Extremes)
+- 2.0 Divine Blast (1, Divine Blast of Radiance)
 - 2.0 Glacial Hammer (1, Glacial Hammer of Shattering)
+- 2.0 Ice Crash (1, Ice Crash of Cadence)
 - 2.0 Perforate (2, Perforate of Duality, Perforate of Bloodshed)
 - 2.0 Shield Crush (1, Shield Crush of the Chieftain)
 - 2.0 Sunder (1, Sunder of Earthbreaking)
@@ -129,14 +131,12 @@ Normal Gem | # | Transfigured Gems | EV
 - 2.0 Orb of Storms (1, Orb of Storms of Squalls)
 - 2.0 Searing Bond (1, Searing Bond of Detonation)
 - 1.0 Cleave (1, Cleave of Rage)
-- 1.0 Divine Blast (1, Divine Blast of Radiance)
 - 1.0 Earthquake (1, Earthquake of Amplification)
 - 1.0 Earthshatter (2, Earthshatter of Prominence, Earthshatter of Fragility)
 - 1.0 Frozen Legion (1, Frozen Legion of Rallying)
 - 1.0 Holy Flame Totem (1, Holy Flame Totem of Ire)
 - 1.0 Holy Hammers (1, Holy Hammers of Spirals)
 - 1.0 Holy Sweep (1, Holy Sweep of Hammerfalls)
-- 1.0 Ice Crash (1, Ice Crash of Cadence)
 - 1.0 Infernal Blow (1, Infernal Blow of Immolation)
 - 1.0 Shockwave Totem (1, Shockwave Totem of Authority)
 - 1.0 Tectonic Slam (1, Tectonic Slam of Cataclysm)
@@ -187,20 +187,20 @@ Normal Gem | # | Transfigured Gems | EV
 
 </details>
 
-## Exchange a Support Gem for a random Exceptional Gem - 19.3c
+## Exchange a Support Gem for a random Exceptional Gem - 17.0c
 
 Exceptional Gem | Price
  :- | -: 
-[Enlighten Support](https://poe.ninja/economy/covens/skill-gems/enlighten-support-1) | 44.0c
-[Empower Support](https://poe.ninja/economy/covens/skill-gems/empower-support-1) | 11.0c
-[Enhance Support](https://poe.ninja/economy/covens/skill-gems/enhance-support-1) | 3.0c
-Average | 19.3c
+[Enlighten Support](https://poe.ninja/economy/covens/skill-gems/enlighten-support-1) | 40.0c
+[Empower Support](https://poe.ninja/economy/covens/skill-gems/empower-support-1) | 7.0c
+[Enhance Support](https://poe.ninja/economy/covens/skill-gems/enhance-support-1) | 4.0c
+Average | 17.0c
 
-## Expected Value per Lab: 117.7c
+## Expected Value per Lab: 127.5c
 
 Divine Font | EV | Appearance Rate
  :- | -: | -: 
-Transform a Skill Gem to be a random Transfigured Gem of the same colour | 89.1c | 100.0%
-Transform a non-Transfigured Skill Gem to be a random Transfigured version | 595.5c | 6.0%
-Exchange a Support Gem for an Empower, Enlightned, or Enhance | 19.3c | 2.5%
-Average | 117.7c | -
+Transform a Skill Gem to be a random Transfigured Gem of the same colour | 88.9c | 100.0%
+Transform a non-Transfigured Skill Gem to be a random Transfigured version | 762.4c | 6.0%
+Exchange a Support Gem for an Empower, Enlightned, or Enhance | 17.0c | 2.5%
+Average | 127.5c | -
