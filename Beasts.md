@@ -1,29 +1,29 @@
 # Beasts
 
-[Covens League](https://poe.ninja/poe1/economy/covens/beasts), fetched at Sun Nov 22 2026 21:57:44 GMT+0000 (Coordinated Universal Time)
+[Covens League](https://poe.ninja/poe1/economy/covens/beasts), fetched at Mon Nov 23 2026 01:58:45 GMT+0000 (Coordinated Universal Time)
 
 
-## Keep (10c - 269c)
+## Keep (10c - 270c)
 
 ```
 ld h|bris|c cr|l pl|bram|l cy|aice|blac|arru|numu|id v|qawa|ic v|id w|c ti|l cr
 ```
 
 <details><summary> Beast Prices </summary><ul>
-<li>Wild Hellion Alpha: 269c</li>
-<li>Wild Bristle Matron: 228c</li>
-<li>Craicic Croaker: 196.3c</li>
-<li>Fenumal Plagued Arachnid: 120.3c</li>
-<li>Wild Brambleback: 59c</li>
-<li>Primal Cystcaller: 50c</li>
-<li>Craiceann, First of the Deep: 42c</li>
-<li>Black Mórrigan: 39c</li>
-<li>Farrul, First of the Plains: 35c</li>
+<li>Wild Hellion Alpha: 270c</li>
+<li>Wild Bristle Matron: 236.5c</li>
+<li>Craicic Croaker: 207.9c</li>
+<li>Fenumal Plagued Arachnid: 130c</li>
+<li>Wild Brambleback: 80c</li>
+<li>Primal Cystcaller: 50.8c</li>
+<li>Craiceann, First of the Deep: 45c</li>
+<li>Black Mórrigan: 40c</li>
+<li>Farrul, First of the Plains: 37c</li>
 <li>Fenumus, First of the Night: 35c</li>
-<li>Vivid Vulture: 34.3c</li>
+<li>Vivid Vulture: 35c</li>
 <li>Saqawal, First of the Sky: 30c</li>
-<li>Craicic Vassal: 24c</li>
-<li>Vivid Watcher: 13c</li>
+<li>Craicic Vassal: 25c</li>
+<li>Vivid Watcher: 21.4c</li>
 <li>Farric Tiger Alpha: 10c</li>
 <li>Primal Crushclaw: 10c</li>
 </ul></details>
@@ -31,20 +31,20 @@ ld h|bris|c cr|l pl|bram|l cy|aice|blac|arru|numu|id v|qawa|ic v|id w|c ti|l cr
 ## Borderline (2c - 5c)
 
 ```
-d ab|sand|ic a|ic l|al h|c wo|al r|c fr|cic m|c sq|e rhe|c sp
+d ab|sand|ic l|c wo|c sq|al r|ic a|c fr|al h|cic m|e rhe|c sp
 ```
 
 <details><summary> Beast Prices </summary><ul>
 <li>Vivid Abberarach: 5c</li>
 <li>Craicic Sand Spitter: 4c</li>
-<li>Farric Ape: 4c</li>
 <li>Farric Lynx Alpha: 3c</li>
-<li>Fenumal Hybrid Arachnid: 3c</li>
 <li>Farric Wolf Alpha: 3c</li>
+<li>Craicic Squid: 3c</li>
 <li>Primal Rhex Matriarch: 3c</li>
+<li>Farric Ape: 2.3c</li>
 <li>Farric Frost Hellion Alpha: 2c</li>
+<li>Fenumal Hybrid Arachnid: 2c</li>
 <li>Craicic Maw: 2c</li>
-<li>Craicic Squid: 2c</li>
 <li>Saqawine Rhex: 2c</li>
 <li>Craicic Spider Crab: 2c</li>
 </ul></details>
