@@ -10,4 +10,4 @@ Prices updated every 30 minutes on league start, 4 hours later in the league
 ## Other
 
 * [Heist](https://github.com/nick-ng/poe-economy/wiki/Heist) - Heist cheat sheet
-* [Sanctum](https://github.com/nick-ng) - Sanctum cheat sheet
+* [Sanctum](https://github.com/nick-ng/poe-economy/wiki/Sanctum) - Sanctum cheat sheet
